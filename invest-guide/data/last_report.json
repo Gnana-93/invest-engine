@@ -1,46 +1,13 @@
 {
- "date": "2026-11-28",
- "buy": [
-  {
-   "symbol": "ELECON",
-   "score": 61.1,
-   "parts": {
-    "quality": 71.2,
-    "evidence": 13.6,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 440.95,
-   "date": "2026-11-28",
-   "causes": [
-    "dividend_split"
-   ]
-  }
- ],
+ "date": "2026-11-29",
+ "buy": [],
  "watch": [
   {
-   "symbol": "OBEROIRLTY",
-   "score": 59.6,
+   "symbol": "TRIDENT",
+   "score": 59.1,
    "parts": {
-    "quality": 68.6,
-    "evidence": 13.6,
+    "quality": 67.7,
+    "evidence": 13.8,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -63,11 +30,38 @@
    ]
   },
   {
-   "symbol": "LINDEINDIA",
-   "score": 49.5,
+   "symbol": "BEL",
+   "score": 51.1,
    "parts": {
-    "quality": 51.9,
-    "evidence": 13.6,
+    "quality": 54.5,
+    "evidence": 13.8,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "C",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ]
+  },
+  {
+   "symbol": "SIEMENS",
+   "score": 47.8,
+   "parts": {
+    "quality": 48.9,
+    "evidence": 13.8,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
