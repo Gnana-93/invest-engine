@@ -1,12 +1,12 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "buy": [
   {
-   "symbol": "INDUSTOWER",
-   "score": 67.4,
+   "symbol": "APLAPOLLO",
+   "score": 60.4,
    "parts": {
-    "quality": 67.9,
-    "evidence": 46.7,
+    "quality": 56.3,
+    "evidence": 46.5,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -27,40 +27,8 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 377.65,
-   "date": "2026-11-30",
-   "causes": [
-    "dividend_split"
-   ]
-  },
-  {
-   "symbol": "KPRMILL",
-   "score": 61.3,
-   "parts": {
-    "quality": 71.3,
-    "evidence": 14.1,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 1217.3,
-   "date": "2026-11-30",
+   "ref_price": 1577.0,
+   "date": "2026-12-01",
    "causes": [
     "dividend_split"
    ]
@@ -68,11 +36,11 @@
  ],
  "watch": [
   {
-   "symbol": "ELGIEQUIP",
-   "score": 52.6,
+   "symbol": "BEL",
+   "score": 51.3,
    "parts": {
-    "quality": 56.8,
-    "evidence": 14.1,
+    "quality": 54.5,
+    "evidence": 14.6,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
