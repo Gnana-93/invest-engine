@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-01T09:57:26.347053",
+ "generated": "2026-12-02T16:49:12.721202",
  "universe_symbols": 150,
  "symbols_with_events": 150,
- "total_evaluable_events": 2083,
+ "total_evaluable_events": 2089,
  "method": "evicting detectors, no lookahead, real cached NSE data",
  "regimes": {
   "spike": {
-   "n": 1104,
+   "n": 1109,
    "hit_rate": 0.328,
-   "raw_hits": 361,
-   "raw_rate": 0.327,
-   "avg_fwd": 3.72,
-   "consistency": 0.429
+   "raw_hits": 362,
+   "raw_rate": 0.326,
+   "avg_fwd": 3.71,
+   "consistency": 0.43
   },
   "trend": {
    "n": 227,
@@ -30,12 +30,12 @@
    "consistency": 0.115
   },
   "mom63_1": {
-   "n": 545,
-   "hit_rate": 0.338,
-   "raw_hits": 183,
-   "raw_rate": 0.336,
-   "avg_fwd": 2.09,
-   "consistency": 0.283
+   "n": 546,
+   "hit_rate": 0.339,
+   "raw_hits": 184,
+   "raw_rate": 0.337,
+   "avg_fwd": 2.1,
+   "consistency": 0.275
   }
  },
  "signals": {
@@ -64,12 +64,12 @@
    "consistency": 0.212
   },
   "mom63_1:mom63_1": {
-   "n": 545,
-   "hit_rate": 0.338,
-   "raw_hits": 183,
-   "raw_rate": 0.336,
-   "avg_fwd": 2.09,
-   "consistency": 0.283
+   "n": 546,
+   "hit_rate": 0.339,
+   "raw_hits": 184,
+   "raw_rate": 0.337,
+   "avg_fwd": 2.1,
+   "consistency": 0.275
   },
   "mom63_1:mom63_1+vol": {
    "n": 40,
@@ -80,28 +80,28 @@
    "consistency": 0.1
   },
   "mom63_1:mom63_1-vol": {
-   "n": 505,
-   "hit_rate": 0.333,
-   "raw_hits": 167,
-   "raw_rate": 0.331,
+   "n": 506,
+   "hit_rate": 0.335,
+   "raw_hits": 168,
+   "raw_rate": 0.332,
    "avg_fwd": 1.92,
-   "consistency": 0.296
+   "consistency": 0.289
   },
   "spike:spike": {
-   "n": 1104,
+   "n": 1109,
    "hit_rate": 0.328,
-   "raw_hits": 361,
-   "raw_rate": 0.327,
-   "avg_fwd": 3.72,
-   "consistency": 0.429
+   "raw_hits": 362,
+   "raw_rate": 0.326,
+   "avg_fwd": 3.71,
+   "consistency": 0.43
   },
   "spike:spike+vol": {
-   "n": 557,
-   "hit_rate": 0.308,
-   "raw_hits": 170,
-   "raw_rate": 0.305,
+   "n": 562,
+   "hit_rate": 0.307,
+   "raw_hits": 171,
+   "raw_rate": 0.304,
    "avg_fwd": 1.51,
-   "consistency": 0.428
+   "consistency": 0.418
   },
   "spike:spike-vol": {
    "n": 547,
