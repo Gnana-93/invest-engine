@@ -1,11 +1,11 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "buy": [
   {
-   "symbol": "ELECON",
-   "score": 70.2,
+   "symbol": "CESC",
+   "score": 71.9,
    "parts": {
-    "quality": 71.2,
+    "quality": 74.1,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -27,15 +27,15 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 446.7,
-   "date": "2026-12-03",
+   "ref_price": 124.55,
+   "date": "2026-12-04",
    "causes": []
   },
   {
-   "symbol": "INDIAMART",
-   "score": 67.9,
+   "symbol": "ONESOURCE",
+   "score": 64.5,
    "parts": {
-    "quality": 67.4,
+    "quality": 61.7,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -57,15 +57,15 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 1548.2,
-   "date": "2026-12-03",
+   "ref_price": 1447.9,
+   "date": "2026-12-04",
    "causes": []
   },
   {
-   "symbol": "ITC",
-   "score": 67.2,
+   "symbol": "BRIGADE",
+   "score": 63.8,
    "parts": {
-    "quality": 66.2,
+    "quality": 60.5,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -87,15 +87,15 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 303.5,
-   "date": "2026-12-03",
+   "ref_price": 602.25,
+   "date": "2026-12-04",
    "causes": []
   },
   {
-   "symbol": "CYIENT",
-   "score": 61.1,
+   "symbol": "EIHOTEL",
+   "score": 63.5,
    "parts": {
-    "quality": 55.9,
+    "quality": 60.1,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -117,17 +117,17 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 1225.8,
-   "date": "2026-12-03",
+   "ref_price": 351.25,
+   "date": "2026-12-04",
    "causes": []
   }
  ],
  "watch": [
   {
-   "symbol": "AZAD",
-   "score": 59.1,
+   "symbol": "CARBORUNIV",
+   "score": 53.5,
    "parts": {
-    "quality": 52.7,
+    "quality": 43.4,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
