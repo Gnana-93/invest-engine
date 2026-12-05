@@ -1,11 +1,11 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "buy": [
   {
-   "symbol": "CESC",
-   "score": 71.9,
+   "symbol": "AFFLE",
+   "score": 60.4,
    "parts": {
-    "quality": 74.1,
+    "quality": 54.9,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -27,129 +27,11 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 124.55,
-   "date": "2026-12-04",
-   "causes": []
-  },
-  {
-   "symbol": "ONESOURCE",
-   "score": 64.5,
-   "parts": {
-    "quality": 61.7,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 1447.9,
-   "date": "2026-12-04",
-   "causes": []
-  },
-  {
-   "symbol": "BRIGADE",
-   "score": 63.8,
-   "parts": {
-    "quality": 60.5,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 602.25,
-   "date": "2026-12-04",
-   "causes": []
-  },
-  {
-   "symbol": "EIHOTEL",
-   "score": 63.5,
-   "parts": {
-    "quality": 60.1,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 351.25,
-   "date": "2026-12-04",
+   "ref_price": 1615.1,
+   "date": "2026-12-05",
    "causes": []
   }
  ],
- "watch": [
-  {
-   "symbol": "CARBORUNIV",
-   "score": 53.5,
-   "parts": {
-    "quality": 43.4,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ]
-  }
- ],
+ "watch": [],
  "alerts": []
 }
