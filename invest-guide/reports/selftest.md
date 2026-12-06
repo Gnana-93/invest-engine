@@ -1,5 +1,5 @@
 # Nightly Investment Brief — selftest
-_generated 2026-12-05 02:53 UTC · engine v1.0.0-selftest_
+_generated 2026-12-06 02:17 UTC · engine v1.0.0-selftest_
 
 ## 1. Market context
 Nifty data unavailable tonight (fetch failed — see data note).

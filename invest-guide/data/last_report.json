@@ -1,12 +1,57 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "buy": [
   {
-   "symbol": "AFFLE",
-   "score": 60.4,
+   "symbol": "CHENNPETRO",
+   "score": 69.3,
    "parts": {
-    "quality": 54.9,
-    "evidence": 50.0,
+    "quality": 84.2,
+    "evidence": 15.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "deep_value",
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "deep_value",
+     "criteria_passed": [
+      "pe <= max",
+      "pb <= max",
+      "debt_equity <= max",
+      "earnings stabilizing"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0
+    },
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 1282.4,
+   "date": "2026-12-06",
+   "causes": [
+    "dividend_split"
+   ]
+  },
+  {
+   "symbol": "TRIDENT",
+   "score": 67.2,
+   "parts": {
+    "quality": 67.7,
+    "evidence": 46.4,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -27,11 +72,68 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 1615.1,
-   "date": "2026-12-05",
-   "causes": []
+   "ref_price": 24.02,
+   "date": "2026-12-06",
+   "causes": [
+    "dividend_split"
+   ]
   }
  ],
- "watch": [],
+ "watch": [
+  {
+   "symbol": "RAILTEL",
+   "score": 58.5,
+   "parts": {
+    "quality": 66.2,
+    "evidence": 15.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "C",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ]
+  },
+  {
+   "symbol": "TATACOMM",
+   "score": 47.7,
+   "parts": {
+    "quality": 48.3,
+    "evidence": 15.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "C",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ]
+  }
+ ],
  "alerts": []
 }
