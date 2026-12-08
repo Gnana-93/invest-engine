@@ -1,66 +1,75 @@
 {
- "date": "2026-12-07",
- "buy": [],
+ "date": "2026-12-08",
+ "buy": [
+  {
+   "symbol": "TECHM",
+   "score": 66.2,
+   "parts": {
+    "quality": 66.2,
+    "evidence": 45.9,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 958.8,
+   "date": "2026-12-08",
+   "causes": [
+    "dividend_split"
+   ]
+  }
+ ],
  "watch": [
   {
-   "symbol": "IRCTC",
-   "score": 55.9,
+   "symbol": "TVSMOTOR",
+   "score": 54.7,
    "parts": {
-    "quality": 62.0,
+    "quality": 59.9,
     "evidence": 15.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
    "band": "C",
    "strategies": [
-    "turnaround"
+    "quality_compounder"
    ],
    "hits": [
     {
-     "strategy": "turnaround",
+     "strategy": "quality_compounder",
      "criteria_passed": [
-      "margins improving",
-      "not loss-making"
+      "roce_est >= min",
+      "debt_equity <= max",
+      "rev_growth >= min",
+      "earn_growth >= min",
+      "opm >= min",
+      "fcf positive"
      ],
      "criteria_unknown": [],
      "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+     "data_quality": 1.0
     }
    ]
   },
   {
-   "symbol": "BHARATFORG",
-   "score": 54.3,
+   "symbol": "SIGNATURE",
+   "score": 46.7,
    "parts": {
-    "quality": 46.3,
-    "evidence": 46.2,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ]
-  },
-  {
-   "symbol": "AZAD",
-   "score": 50.4,
-   "parts": {
-    "quality": 52.7,
+    "quality": 46.7,
     "evidence": 15.0,
     "data_quality": 100.0,
     "liquidity": 100.0
