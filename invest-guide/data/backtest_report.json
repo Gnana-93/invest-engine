@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-08T07:08:04.107578",
+ "generated": "2026-12-09T05:43:02.786913",
  "universe_symbols": 150,
  "symbols_with_events": 150,
- "total_evaluable_events": 2086,
+ "total_evaluable_events": 2094,
  "method": "evicting detectors, no lookahead, real cached NSE data",
  "regimes": {
   "spike": {
-   "n": 1116,
-   "hit_rate": 0.322,
-   "raw_hits": 358,
-   "raw_rate": 0.321,
-   "avg_fwd": 3.5,
-   "consistency": 0.434
+   "n": 1124,
+   "hit_rate": 0.324,
+   "raw_hits": 363,
+   "raw_rate": 0.323,
+   "avg_fwd": 3.53,
+   "consistency": 0.429
   },
   "trend": {
    "n": 223,
@@ -88,36 +88,36 @@
    "consistency": 0.276
   },
   "spike:spike": {
-   "n": 1116,
-   "hit_rate": 0.322,
-   "raw_hits": 358,
-   "raw_rate": 0.321,
-   "avg_fwd": 3.5,
-   "consistency": 0.434
+   "n": 1124,
+   "hit_rate": 0.324,
+   "raw_hits": 363,
+   "raw_rate": 0.323,
+   "avg_fwd": 3.53,
+   "consistency": 0.429
   },
   "spike:spike+vol": {
-   "n": 571,
-   "hit_rate": 0.307,
-   "raw_hits": 174,
-   "raw_rate": 0.305,
-   "avg_fwd": 1.49,
-   "consistency": 0.42
+   "n": 576,
+   "hit_rate": 0.312,
+   "raw_hits": 178,
+   "raw_rate": 0.309,
+   "avg_fwd": 1.62,
+   "consistency": 0.4
   },
   "spike:spike-vol": {
-   "n": 545,
+   "n": 548,
    "hit_rate": 0.34,
-   "raw_hits": 184,
+   "raw_hits": 185,
    "raw_rate": 0.338,
-   "avg_fwd": 5.6,
-   "consistency": 0.451
+   "avg_fwd": 5.54,
+   "consistency": 0.445
   },
   "spike:violent": {
-   "n": 95,
-   "hit_rate": 0.359,
-   "raw_hits": 33,
-   "raw_rate": 0.347,
-   "avg_fwd": 1.39,
-   "consistency": 0.347
+   "n": 96,
+   "hit_rate": 0.365,
+   "raw_hits": 34,
+   "raw_rate": 0.354,
+   "avg_fwd": 1.65,
+   "consistency": 0.292
   },
   "trend:monthly": {
    "n": 36,

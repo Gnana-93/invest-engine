@@ -1,12 +1,12 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "buy": [
   {
-   "symbol": "TECHM",
-   "score": 66.2,
+   "symbol": "IEX",
+   "score": 70.7,
    "parts": {
-    "quality": 66.2,
-    "evidence": 45.9,
+    "quality": 72.0,
+    "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -27,50 +27,45 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 958.8,
-   "date": "2026-12-08",
-   "causes": [
-    "dividend_split"
-   ]
+   "ref_price": 109.12,
+   "date": "2026-12-09",
+   "causes": []
   }
  ],
  "watch": [
   {
-   "symbol": "TVSMOTOR",
-   "score": 54.7,
+   "symbol": "CARBORUNIV",
+   "score": 53.5,
    "parts": {
-    "quality": 59.9,
-    "evidence": 15.0,
+    "quality": 43.4,
+    "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
    "band": "C",
    "strategies": [
-    "quality_compounder"
+    "turnaround"
    ],
    "hits": [
     {
-     "strategy": "quality_compounder",
+     "strategy": "turnaround",
      "criteria_passed": [
-      "roce_est >= min",
-      "debt_equity <= max",
-      "rev_growth >= min",
-      "earn_growth >= min",
-      "opm >= min",
-      "fcf positive"
+      "margins improving",
+      "not loss-making"
      ],
      "criteria_unknown": [],
      "bonus": 0,
-     "data_quality": 1.0
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ]
   },
   {
-   "symbol": "SIGNATURE",
-   "score": 46.7,
+   "symbol": "ZYDUSWELL",
+   "score": 51.2,
    "parts": {
-    "quality": 46.7,
-    "evidence": 15.0,
+    "quality": 39.6,
+    "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
