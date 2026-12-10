@@ -1,12 +1,12 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "buy": [
   {
-   "symbol": "IEX",
-   "score": 70.7,
+   "symbol": "MAXHEALTH",
+   "score": 63.4,
    "parts": {
-    "quality": 72.0,
-    "evidence": 50.0,
+    "quality": 61.6,
+    "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -27,18 +27,20 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 109.12,
-   "date": "2026-12-09",
-   "causes": []
+   "ref_price": 1058.6,
+   "date": "2026-12-10",
+   "causes": [
+    "dividend_split"
+   ]
   }
  ],
  "watch": [
   {
-   "symbol": "CARBORUNIV",
-   "score": 53.5,
+   "symbol": "KPRMILL",
+   "score": 59.1,
    "parts": {
-    "quality": 43.4,
-    "evidence": 50.0,
+    "quality": 67.2,
+    "evidence": 15.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -61,11 +63,11 @@
    ]
   },
   {
-   "symbol": "ZYDUSWELL",
-   "score": 51.2,
+   "symbol": "LEMONTREE",
+   "score": 49.7,
    "parts": {
-    "quality": 39.6,
-    "evidence": 50.0,
+    "quality": 51.6,
+    "evidence": 15.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
