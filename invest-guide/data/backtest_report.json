@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-10T09:33:43.262528",
+ "generated": "2026-12-11T10:55:58.860282",
  "universe_symbols": 150,
  "symbols_with_events": 150,
- "total_evaluable_events": 2075,
+ "total_evaluable_events": 2074,
  "method": "evicting detectors, no lookahead, real cached NSE data",
  "regimes": {
   "spike": {
-   "n": 1105,
+   "n": 1104,
    "hit_rate": 0.312,
    "raw_hits": 343,
-   "raw_rate": 0.31,
-   "avg_fwd": 3.74,
-   "consistency": 0.433
+   "raw_rate": 0.311,
+   "avg_fwd": 3.77,
+   "consistency": 0.429
   },
   "trend": {
    "n": 223,
-   "hit_rate": 0.329,
-   "raw_hits": 72,
-   "raw_rate": 0.323,
-   "avg_fwd": 13.78,
+   "hit_rate": 0.325,
+   "raw_hits": 71,
+   "raw_rate": 0.318,
+   "avg_fwd": 13.48,
    "consistency": 0.268
   },
   "high52": {
    "n": 200,
-   "hit_rate": 0.404,
-   "raw_hits": 80,
-   "raw_rate": 0.4,
-   "avg_fwd": 0.45,
+   "hit_rate": 0.409,
+   "raw_hits": 81,
+   "raw_rate": 0.405,
+   "avg_fwd": 0.36,
    "consistency": 0.1
   },
   "mom63_1": {
@@ -41,26 +41,26 @@
  "signals": {
   "high52:high52": {
    "n": 200,
-   "hit_rate": 0.404,
-   "raw_hits": 80,
-   "raw_rate": 0.4,
-   "avg_fwd": 0.45,
+   "hit_rate": 0.409,
+   "raw_hits": 81,
+   "raw_rate": 0.405,
+   "avg_fwd": 0.36,
    "consistency": 0.1
   },
   "high52:high52+vol": {
-   "n": 72,
-   "hit_rate": 0.425,
+   "n": 71,
+   "hit_rate": 0.43,
    "raw_hits": 30,
-   "raw_rate": 0.417,
-   "avg_fwd": 2.24,
+   "raw_rate": 0.423,
+   "avg_fwd": 2.26,
    "consistency": 0.111
   },
   "high52:high52-vol": {
-   "n": 128,
-   "hit_rate": 0.397,
-   "raw_hits": 50,
-   "raw_rate": 0.391,
-   "avg_fwd": -0.56,
+   "n": 129,
+   "hit_rate": 0.401,
+   "raw_hits": 51,
+   "raw_rate": 0.395,
+   "avg_fwd": -0.69,
    "consistency": 0.242
   },
   "mom63_1:mom63_1": {
@@ -76,7 +76,7 @@
    "hit_rate": 0.417,
    "raw_hits": 16,
    "raw_rate": 0.4,
-   "avg_fwd": 3.99,
+   "avg_fwd": 4.29,
    "consistency": 0.1
   },
   "mom63_1:mom63_1-vol": {
@@ -84,47 +84,47 @@
    "hit_rate": 0.334,
    "raw_hits": 168,
    "raw_rate": 0.331,
-   "avg_fwd": 1.97,
+   "avg_fwd": 1.94,
    "consistency": 0.276
   },
   "spike:spike": {
-   "n": 1105,
+   "n": 1104,
    "hit_rate": 0.312,
    "raw_hits": 343,
-   "raw_rate": 0.31,
-   "avg_fwd": 3.74,
-   "consistency": 0.433
+   "raw_rate": 0.311,
+   "avg_fwd": 3.77,
+   "consistency": 0.429
   },
   "spike:spike+vol": {
-   "n": 591,
-   "hit_rate": 0.322,
-   "raw_hits": 189,
-   "raw_rate": 0.32,
-   "avg_fwd": 1.82,
+   "n": 588,
+   "hit_rate": 0.32,
+   "raw_hits": 187,
+   "raw_rate": 0.318,
+   "avg_fwd": 1.81,
    "consistency": 0.409
   },
   "spike:spike-vol": {
-   "n": 514,
-   "hit_rate": 0.303,
-   "raw_hits": 154,
-   "raw_rate": 0.3,
-   "avg_fwd": 5.94,
-   "consistency": 0.427
+   "n": 516,
+   "hit_rate": 0.305,
+   "raw_hits": 156,
+   "raw_rate": 0.302,
+   "avg_fwd": 6.01,
+   "consistency": 0.403
   },
   "spike:violent": {
-   "n": 82,
-   "hit_rate": 0.322,
+   "n": 83,
+   "hit_rate": 0.319,
    "raw_hits": 25,
-   "raw_rate": 0.305,
-   "avg_fwd": 0.61,
-   "consistency": 0.317
+   "raw_rate": 0.301,
+   "avg_fwd": 0.86,
+   "consistency": 0.333
   },
   "trend:monthly": {
    "n": 32,
    "hit_rate": 0.35,
    "raw_hits": 10,
    "raw_rate": 0.312,
-   "avg_fwd": 5.85,
+   "avg_fwd": 5.7,
    "consistency": 0.25
   },
   "trend:monthly+vol": {
@@ -140,15 +140,15 @@
    "hit_rate": 0.364,
    "raw_hits": 8,
    "raw_rate": 0.32,
-   "avg_fwd": 3.07,
+   "avg_fwd": 2.87,
    "consistency": 0.429
   },
   "trend:weekly": {
    "n": 191,
-   "hit_rate": 0.332,
-   "raw_hits": 62,
-   "raw_rate": 0.325,
-   "avg_fwd": 15.11,
+   "hit_rate": 0.327,
+   "raw_hits": 61,
+   "raw_rate": 0.319,
+   "avg_fwd": 14.78,
    "consistency": 0.271
   },
   "trend:weekly+vol": {
@@ -156,15 +156,15 @@
    "hit_rate": 0.373,
    "raw_hits": 24,
    "raw_rate": 0.358,
-   "avg_fwd": 15.76,
+   "avg_fwd": 15.33,
    "consistency": 0.176
   },
   "trend:weekly-vol": {
    "n": 124,
-   "hit_rate": 0.318,
-   "raw_hits": 38,
-   "raw_rate": 0.306,
-   "avg_fwd": 14.76,
+   "hit_rate": 0.311,
+   "raw_hits": 37,
+   "raw_rate": 0.298,
+   "avg_fwd": 14.48,
    "consistency": 0.323
   }
  },

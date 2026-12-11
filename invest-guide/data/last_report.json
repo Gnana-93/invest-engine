@@ -1,34 +1,35 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "buy": [
   {
-   "symbol": "MAXHEALTH",
-   "score": 63.4,
+   "symbol": "GESHIP",
+   "score": 68.6,
    "parts": {
-    "quality": 61.6,
+    "quality": 70.2,
     "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
    "band": "B",
    "strategies": [
-    "turnaround"
+    "deep_value"
    ],
    "hits": [
     {
-     "strategy": "turnaround",
+     "strategy": "deep_value",
      "criteria_passed": [
-      "margins improving",
-      "not loss-making"
+      "pe <= max",
+      "pb <= max",
+      "debt_equity <= max",
+      "earnings stabilizing"
      ],
      "criteria_unknown": [],
      "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+     "data_quality": 1.0
     }
    ],
-   "ref_price": 1058.6,
-   "date": "2026-12-10",
+   "ref_price": 1582.9,
+   "date": "2026-12-11",
    "causes": [
     "dividend_split"
    ]
@@ -36,37 +37,10 @@
  ],
  "watch": [
   {
-   "symbol": "KPRMILL",
-   "score": 59.1,
+   "symbol": "ICICIGI",
+   "score": 57.5,
    "parts": {
-    "quality": 67.2,
-    "evidence": 15.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ]
-  },
-  {
-   "symbol": "LEMONTREE",
-   "score": 49.7,
-   "parts": {
-    "quality": 51.6,
+    "quality": 64.5,
     "evidence": 15.0,
     "data_quality": 100.0,
     "liquidity": 100.0
