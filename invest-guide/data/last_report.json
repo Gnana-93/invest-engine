@@ -1,51 +1,16 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "buy": [
   {
-   "symbol": "GESHIP",
-   "score": 68.6,
+   "symbol": "ELECON",
+   "score": 70.2,
    "parts": {
-    "quality": 70.2,
-    "evidence": 45.9,
+    "quality": 71.2,
+    "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
    "band": "B",
-   "strategies": [
-    "deep_value"
-   ],
-   "hits": [
-    {
-     "strategy": "deep_value",
-     "criteria_passed": [
-      "pe <= max",
-      "pb <= max",
-      "debt_equity <= max",
-      "earnings stabilizing"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0
-    }
-   ],
-   "ref_price": 1582.9,
-   "date": "2026-12-11",
-   "causes": [
-    "dividend_split"
-   ]
-  }
- ],
- "watch": [
-  {
-   "symbol": "ICICIGI",
-   "score": 57.5,
-   "parts": {
-    "quality": 64.5,
-    "evidence": 15.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
    "strategies": [
     "turnaround"
    ],
@@ -61,8 +26,132 @@
      "data_quality": 1.0,
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
-   ]
+   ],
+   "ref_price": 437.85,
+   "date": "2026-12-12",
+   "causes": []
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "score": 66.6,
+   "parts": {
+    "quality": 65.1,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 1295.4,
+   "date": "2026-12-12",
+   "causes": []
+  },
+  {
+   "symbol": "WIPRO",
+   "score": 65.4,
+   "parts": {
+    "quality": 63.2,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 197.74,
+   "date": "2026-12-12",
+   "causes": []
+  },
+  {
+   "symbol": "EIHOTEL",
+   "score": 63.7,
+   "parts": {
+    "quality": 60.3,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 363.15,
+   "date": "2026-12-12",
+   "causes": []
+  },
+  {
+   "symbol": "CONCORDBIO",
+   "score": 61.7,
+   "parts": {
+    "quality": 57.0,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 594.9,
+   "date": "2026-12-12",
+   "causes": []
   }
  ],
+ "watch": [],
  "alerts": []
 }
