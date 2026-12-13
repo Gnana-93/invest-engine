@@ -1,11 +1,11 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "buy": [
   {
-   "symbol": "ELECON",
-   "score": 70.2,
+   "symbol": "RAILTEL",
+   "score": 67.2,
    "parts": {
-    "quality": 71.2,
+    "quality": 66.2,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -27,98 +27,8 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 437.85,
-   "date": "2026-12-12",
-   "causes": []
-  },
-  {
-   "symbol": "MOTILALOFS",
-   "score": 66.6,
-   "parts": {
-    "quality": 65.1,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 1295.4,
-   "date": "2026-12-12",
-   "causes": []
-  },
-  {
-   "symbol": "WIPRO",
-   "score": 65.4,
-   "parts": {
-    "quality": 63.2,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 197.74,
-   "date": "2026-12-12",
-   "causes": []
-  },
-  {
-   "symbol": "EIHOTEL",
-   "score": 63.7,
-   "parts": {
-    "quality": 60.3,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 363.15,
-   "date": "2026-12-12",
+   "ref_price": 242.97,
+   "date": "2026-12-13",
    "causes": []
   },
   {
@@ -148,7 +58,37 @@
     }
    ],
    "ref_price": 594.9,
-   "date": "2026-12-12",
+   "date": "2026-12-13",
+   "causes": []
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "score": 61.3,
+   "parts": {
+    "quality": 56.3,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 1597.1,
+   "date": "2026-12-13",
    "causes": []
   }
  ],
