@@ -1,13 +1,106 @@
 {
- "date": "2026-12-14",
- "buy": [],
+ "date": "2026-12-15",
+ "buy": [
+  {
+   "symbol": "NTPC",
+   "score": 70.8,
+   "parts": {
+    "quality": 72.1,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "deep_value"
+   ],
+   "hits": [
+    {
+     "strategy": "deep_value",
+     "criteria_passed": [
+      "pe <= max",
+      "pb <= max",
+      "debt_equity <= max",
+      "earnings stabilizing"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0
+    }
+   ],
+   "ref_price": 319.0,
+   "date": "2026-12-15",
+   "causes": []
+  },
+  {
+   "symbol": "GESHIP",
+   "score": 69.6,
+   "parts": {
+    "quality": 70.2,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "deep_value"
+   ],
+   "hits": [
+    {
+     "strategy": "deep_value",
+     "criteria_passed": [
+      "pe <= max",
+      "pb <= max",
+      "debt_equity <= max",
+      "earnings stabilizing"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0
+    }
+   ],
+   "ref_price": 1553.0,
+   "date": "2026-12-15",
+   "causes": []
+  },
+  {
+   "symbol": "HDFCAMC",
+   "score": 61.0,
+   "parts": {
+    "quality": 55.8,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 2716.0,
+   "date": "2026-12-15",
+   "causes": []
+  }
+ ],
  "watch": [
   {
-   "symbol": "GODFRYPHLP",
-   "score": 59.4,
+   "symbol": "LEMONTREE",
+   "score": 58.5,
    "parts": {
-    "quality": 54.8,
-    "evidence": 45.9,
+    "quality": 51.6,
+    "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -31,10 +124,10 @@
   },
   {
    "symbol": "NYKAA",
-   "score": 55.2,
+   "score": 56.2,
    "parts": {
     "quality": 47.8,
-    "evidence": 45.9,
+    "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
