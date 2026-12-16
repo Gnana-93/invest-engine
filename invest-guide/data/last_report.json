@@ -1,74 +1,12 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "buy": [
   {
-   "symbol": "NTPC",
-   "score": 70.8,
+   "symbol": "JSWENERGY",
+   "score": 71.3,
    "parts": {
-    "quality": 72.1,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "deep_value"
-   ],
-   "hits": [
-    {
-     "strategy": "deep_value",
-     "criteria_passed": [
-      "pe <= max",
-      "pb <= max",
-      "debt_equity <= max",
-      "earnings stabilizing"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0
-    }
-   ],
-   "ref_price": 319.0,
-   "date": "2026-12-15",
-   "causes": []
-  },
-  {
-   "symbol": "GESHIP",
-   "score": 69.6,
-   "parts": {
-    "quality": 70.2,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "deep_value"
-   ],
-   "hits": [
-    {
-     "strategy": "deep_value",
-     "criteria_passed": [
-      "pe <= max",
-      "pb <= max",
-      "debt_equity <= max",
-      "earnings stabilizing"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0
-    }
-   ],
-   "ref_price": 1553.0,
-   "date": "2026-12-15",
-   "causes": []
-  },
-  {
-   "symbol": "HDFCAMC",
-   "score": 61.0,
-   "parts": {
-    "quality": 55.8,
-    "evidence": 50.0,
+    "quality": 74.8,
+    "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -89,18 +27,53 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 2716.0,
-   "date": "2026-12-15",
-   "causes": []
+   "ref_price": 493.45,
+   "date": "2026-12-16",
+   "causes": [
+    "dividend_split"
+   ]
+  },
+  {
+   "symbol": "SAIL",
+   "score": 67.5,
+   "parts": {
+    "quality": 68.4,
+    "evidence": 45.9,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "deep_value"
+   ],
+   "hits": [
+    {
+     "strategy": "deep_value",
+     "criteria_passed": [
+      "pe <= max",
+      "pb <= max",
+      "debt_equity <= max",
+      "earnings stabilizing"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0
+    }
+   ],
+   "ref_price": 153.52,
+   "date": "2026-12-16",
+   "causes": [
+    "dividend_split"
+   ]
   }
  ],
  "watch": [
   {
-   "symbol": "LEMONTREE",
-   "score": 58.5,
+   "symbol": "BRITANNIA",
+   "score": 50.1,
    "parts": {
-    "quality": 51.6,
-    "evidence": 50.0,
+    "quality": 52.2,
+    "evidence": 15.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -123,11 +96,11 @@
    ]
   },
   {
-   "symbol": "NYKAA",
-   "score": 56.2,
+   "symbol": "RVNL",
+   "score": 49.4,
    "parts": {
-    "quality": 47.8,
-    "evidence": 50.0,
+    "quality": 38.2,
+    "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
