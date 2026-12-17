@@ -1,16 +1,47 @@
 {
- "date": "2026-12-16",
- "buy": [
+ "date": "2026-12-17",
+ "buy": [],
+ "watch": [
   {
-   "symbol": "JSWENERGY",
-   "score": 71.3,
+   "symbol": "TENNIND",
+   "score": 58.8,
    "parts": {
-    "quality": 74.8,
+    "quality": 66.7,
+    "evidence": 15.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "C",
+   "strategies": [
+    "quality_compounder"
+   ],
+   "hits": [
+    {
+     "strategy": "quality_compounder",
+     "criteria_passed": [
+      "roce_est >= min",
+      "debt_equity <= max",
+      "rev_growth >= min",
+      "earn_growth >= min",
+      "opm >= min",
+      "fcf positive"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0
+    }
+   ]
+  },
+  {
+   "symbol": "BRITANNIA",
+   "score": 57.8,
+   "parts": {
+    "quality": 52.2,
     "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
-   "band": "B",
+   "band": "C",
    "strategies": [
     "turnaround"
    ],
@@ -26,53 +57,13 @@
      "data_quality": 1.0,
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
-   ],
-   "ref_price": 493.45,
-   "date": "2026-12-16",
-   "causes": [
-    "dividend_split"
    ]
   },
   {
-   "symbol": "SAIL",
-   "score": 67.5,
+   "symbol": "GLENMARK",
+   "score": 50.3,
    "parts": {
-    "quality": 68.4,
-    "evidence": 45.9,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "deep_value"
-   ],
-   "hits": [
-    {
-     "strategy": "deep_value",
-     "criteria_passed": [
-      "pe <= max",
-      "pb <= max",
-      "debt_equity <= max",
-      "earnings stabilizing"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0
-    }
-   ],
-   "ref_price": 153.52,
-   "date": "2026-12-16",
-   "causes": [
-    "dividend_split"
-   ]
-  }
- ],
- "watch": [
-  {
-   "symbol": "BRITANNIA",
-   "score": 50.1,
-   "parts": {
-    "quality": 52.2,
+    "quality": 52.6,
     "evidence": 15.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -96,11 +87,11 @@
    ]
   },
   {
-   "symbol": "RVNL",
-   "score": 49.4,
+   "symbol": "MAXHEALTH",
+   "score": 49.8,
    "parts": {
-    "quality": 38.2,
-    "evidence": 45.9,
+    "quality": 51.8,
+    "evidence": 15.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
