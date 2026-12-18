@@ -1,42 +1,77 @@
 {
- "date": "2026-12-17",
- "buy": [],
- "watch": [
+ "date": "2026-12-18",
+ "buy": [
   {
-   "symbol": "TENNIND",
-   "score": 58.8,
+   "symbol": "VIJAYA",
+   "score": 64.8,
    "parts": {
-    "quality": 66.7,
+    "quality": 63.8,
+    "evidence": 45.9,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 1560.6,
+   "date": "2026-12-18",
+   "causes": [
+    "dividend_split"
+   ]
+  },
+  {
+   "symbol": "IEX",
+   "score": 62.1,
+   "parts": {
+    "quality": 72.2,
     "evidence": 15.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
-   "band": "C",
+   "band": "B",
    "strategies": [
-    "quality_compounder"
+    "turnaround"
    ],
    "hits": [
     {
-     "strategy": "quality_compounder",
+     "strategy": "turnaround",
      "criteria_passed": [
-      "roce_est >= min",
-      "debt_equity <= max",
-      "rev_growth >= min",
-      "earn_growth >= min",
-      "opm >= min",
-      "fcf positive"
+      "margins improving",
+      "not loss-making"
      ],
      "criteria_unknown": [],
      "bonus": 0,
-     "data_quality": 1.0
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
+   ],
+   "ref_price": 111.5,
+   "date": "2026-12-18",
+   "causes": [
+    "dividend_split"
    ]
-  },
+  }
+ ],
+ "watch": [
   {
-   "symbol": "BRITANNIA",
-   "score": 57.8,
+   "symbol": "LINDEINDIA",
+   "score": 57.6,
    "parts": {
-    "quality": 52.2,
+    "quality": 51.9,
     "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -60,11 +95,11 @@
    ]
   },
   {
-   "symbol": "GLENMARK",
-   "score": 50.3,
+   "symbol": "ATGL",
+   "score": 57.1,
    "parts": {
-    "quality": 52.6,
-    "evidence": 15.0,
+    "quality": 51.1,
+    "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -87,12 +122,12 @@
    ]
   },
   {
-   "symbol": "MAXHEALTH",
-   "score": 49.8,
+   "symbol": "PPLPHARMA",
+   "score": 50.6,
    "parts": {
-    "quality": 51.8,
-    "evidence": 15.0,
-    "data_quality": 100.0,
+    "quality": 42.0,
+    "evidence": 45.9,
+    "data_quality": 90.0,
     "liquidity": 100.0
    },
    "band": "C",
@@ -108,7 +143,7 @@
      ],
      "criteria_unknown": [],
      "bonus": 0,
-     "data_quality": 1.0,
+     "data_quality": 0.9,
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ]
