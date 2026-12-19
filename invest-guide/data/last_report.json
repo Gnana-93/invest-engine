@@ -1,136 +1,16 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "buy": [
   {
-   "symbol": "VIJAYA",
-   "score": 64.8,
+   "symbol": "CLEANMAX",
+   "score": 72.4,
    "parts": {
-    "quality": 63.8,
-    "evidence": 45.9,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 1560.6,
-   "date": "2026-12-18",
-   "causes": [
-    "dividend_split"
-   ]
-  },
-  {
-   "symbol": "IEX",
-   "score": 62.1,
-   "parts": {
-    "quality": 72.2,
-    "evidence": 15.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 111.5,
-   "date": "2026-12-18",
-   "causes": [
-    "dividend_split"
-   ]
-  }
- ],
- "watch": [
-  {
-   "symbol": "LINDEINDIA",
-   "score": 57.6,
-   "parts": {
-    "quality": 51.9,
-    "evidence": 45.9,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ]
-  },
-  {
-   "symbol": "ATGL",
-   "score": 57.1,
-   "parts": {
-    "quality": 51.1,
-    "evidence": 45.9,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ]
-  },
-  {
-   "symbol": "PPLPHARMA",
-   "score": 50.6,
-   "parts": {
-    "quality": 42.0,
-    "evidence": 45.9,
+    "quality": 76.4,
+    "evidence": 50.0,
     "data_quality": 90.0,
     "liquidity": 100.0
    },
-   "band": "C",
+   "band": "B",
    "strategies": [
     "turnaround"
    ],
@@ -146,8 +26,42 @@
      "data_quality": 0.9,
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
-   ]
+   ],
+   "ref_price": 1289.8,
+   "date": "2026-12-19",
+   "causes": []
+  },
+  {
+   "symbol": "CGPOWER",
+   "score": 61.8,
+   "parts": {
+    "quality": 57.1,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 814.0,
+   "date": "2026-12-19",
+   "causes": []
   }
  ],
+ "watch": [],
  "alerts": []
 }
