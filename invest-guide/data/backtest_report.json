@@ -1,50 +1,50 @@
 {
- "generated": "2026-12-19T00:28:10.857212",
+ "generated": "2026-12-19T23:53:46.684602",
  "universe_symbols": 150,
  "symbols_with_events": 150,
- "total_evaluable_events": 2078,
+ "total_evaluable_events": 2090,
  "method": "evicting detectors, no lookahead, real cached NSE data",
  "regimes": {
   "spike": {
-   "n": 1111,
-   "hit_rate": 0.309,
-   "raw_hits": 342,
-   "raw_rate": 0.308,
-   "avg_fwd": 4.17,
-   "consistency": 0.433
+   "n": 1118,
+   "hit_rate": 0.31,
+   "raw_hits": 345,
+   "raw_rate": 0.309,
+   "avg_fwd": 4.19,
+   "consistency": 0.43
   },
   "trend": {
-   "n": 219,
-   "hit_rate": 0.326,
+   "n": 220,
+   "hit_rate": 0.325,
    "raw_hits": 70,
-   "raw_rate": 0.32,
-   "avg_fwd": 12.61,
-   "consistency": 0.273
+   "raw_rate": 0.318,
+   "avg_fwd": 12.53,
+   "consistency": 0.291
   },
   "high52": {
-   "n": 201,
-   "hit_rate": 0.402,
+   "n": 202,
+   "hit_rate": 0.4,
    "raw_hits": 80,
-   "raw_rate": 0.398,
-   "avg_fwd": 1.04,
+   "raw_rate": 0.396,
+   "avg_fwd": 1.1,
    "consistency": 0.05
   },
   "mom63_1": {
-   "n": 547,
+   "n": 550,
    "hit_rate": 0.339,
-   "raw_hits": 184,
+   "raw_hits": 185,
    "raw_rate": 0.336,
-   "avg_fwd": 2.14,
-   "consistency": 0.263
+   "avg_fwd": 2.15,
+   "consistency": 0.258
   }
  },
  "signals": {
   "high52:high52": {
-   "n": 201,
-   "hit_rate": 0.402,
+   "n": 202,
+   "hit_rate": 0.4,
    "raw_hits": 80,
-   "raw_rate": 0.398,
-   "avg_fwd": 1.04,
+   "raw_rate": 0.396,
+   "avg_fwd": 1.1,
    "consistency": 0.05
   },
   "high52:high52+vol": {
@@ -56,60 +56,60 @@
    "consistency": 0.158
   },
   "high52:high52-vol": {
-   "n": 126,
-   "hit_rate": 0.388,
+   "n": 127,
+   "hit_rate": 0.385,
    "raw_hits": 48,
-   "raw_rate": 0.381,
-   "avg_fwd": 0.23,
-   "consistency": 0.175
+   "raw_rate": 0.378,
+   "avg_fwd": 0.33,
+   "consistency": 0.188
   },
   "mom63_1:mom63_1": {
-   "n": 547,
+   "n": 550,
    "hit_rate": 0.339,
-   "raw_hits": 184,
+   "raw_hits": 185,
    "raw_rate": 0.336,
-   "avg_fwd": 2.14,
-   "consistency": 0.263
+   "avg_fwd": 2.15,
+   "consistency": 0.258
   },
   "mom63_1:mom63_1+vol": {
-   "n": 39,
-   "hit_rate": 0.426,
-   "raw_hits": 16,
-   "raw_rate": 0.41,
-   "avg_fwd": 4.38,
-   "consistency": 0.1
+   "n": 40,
+   "hit_rate": 0.438,
+   "raw_hits": 17,
+   "raw_rate": 0.425,
+   "avg_fwd": 4.67,
+   "consistency": 0.0
   },
   "mom63_1:mom63_1-vol": {
-   "n": 508,
-   "hit_rate": 0.333,
+   "n": 510,
+   "hit_rate": 0.332,
    "raw_hits": 168,
-   "raw_rate": 0.331,
-   "avg_fwd": 1.97,
-   "consistency": 0.276
+   "raw_rate": 0.329,
+   "avg_fwd": 1.96,
+   "consistency": 0.281
   },
   "spike:spike": {
-   "n": 1111,
-   "hit_rate": 0.309,
-   "raw_hits": 342,
-   "raw_rate": 0.308,
-   "avg_fwd": 4.17,
-   "consistency": 0.433
+   "n": 1118,
+   "hit_rate": 0.31,
+   "raw_hits": 345,
+   "raw_rate": 0.309,
+   "avg_fwd": 4.19,
+   "consistency": 0.43
   },
   "spike:spike+vol": {
-   "n": 584,
-   "hit_rate": 0.324,
-   "raw_hits": 188,
-   "raw_rate": 0.322,
-   "avg_fwd": 1.95,
-   "consistency": 0.377
+   "n": 589,
+   "hit_rate": 0.325,
+   "raw_hits": 190,
+   "raw_rate": 0.323,
+   "avg_fwd": 1.98,
+   "consistency": 0.376
   },
   "spike:spike-vol": {
-   "n": 527,
-   "hit_rate": 0.295,
-   "raw_hits": 154,
-   "raw_rate": 0.292,
+   "n": 529,
+   "hit_rate": 0.296,
+   "raw_hits": 155,
+   "raw_rate": 0.293,
    "avg_fwd": 6.64,
-   "consistency": 0.411
+   "consistency": 0.408
   },
   "spike:violent": {
    "n": 80,
@@ -144,20 +144,20 @@
    "consistency": 0.429
   },
   "trend:weekly": {
-   "n": 185,
-   "hit_rate": 0.326,
+   "n": 186,
+   "hit_rate": 0.325,
    "raw_hits": 59,
-   "raw_rate": 0.319,
-   "avg_fwd": 13.87,
+   "raw_rate": 0.317,
+   "avg_fwd": 13.77,
    "consistency": 0.29
   },
   "trend:weekly+vol": {
-   "n": 66,
-   "hit_rate": 0.378,
+   "n": 67,
+   "hit_rate": 0.373,
    "raw_hits": 24,
-   "raw_rate": 0.364,
-   "avg_fwd": 15.72,
-   "consistency": 0.152
+   "raw_rate": 0.358,
+   "avg_fwd": 15.41,
+   "consistency": 0.176
   },
   "trend:weekly-vol": {
    "n": 119,
