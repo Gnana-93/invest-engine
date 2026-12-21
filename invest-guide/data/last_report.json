@@ -1,43 +1,11 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "buy": [
   {
-   "symbol": "CLEANMAX",
-   "score": 71.3,
+   "symbol": "ADANIPORTS",
+   "score": 65.5,
    "parts": {
-    "quality": 76.4,
-    "evidence": 45.9,
-    "data_quality": 90.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 0.9,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 1285.8,
-   "date": "2026-12-19",
-   "causes": [
-    "dividend_split"
-   ]
-  },
-  {
-   "symbol": "CGPOWER",
-   "score": 60.8,
-   "parts": {
-    "quality": 57.1,
+    "quality": 65.1,
     "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -59,23 +27,58 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 802.0,
-   "date": "2026-12-19",
+   "ref_price": 1825.4,
+   "date": "2026-12-21",
    "causes": [
     "dividend_split"
    ]
   },
   {
-   "symbol": "CHOICEIN",
-   "score": 60.4,
+   "symbol": "NTPC",
+   "score": 62.0,
    "parts": {
-    "quality": 69.5,
+    "quality": 72.1,
     "evidence": 15.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
    "band": "B",
    "strategies": [
+    "deep_value"
+   ],
+   "hits": [
+    {
+     "strategy": "deep_value",
+     "criteria_passed": [
+      "pe <= max",
+      "pb <= max",
+      "debt_equity <= max",
+      "earnings stabilizing"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0
+    }
+   ],
+   "ref_price": 322.55,
+   "date": "2026-12-21",
+   "causes": [
+    "dividend_split"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "symbol": "GODFRYPHLP",
+   "score": 59.4,
+   "parts": {
+    "quality": 54.8,
+    "evidence": 45.9,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "C",
+   "strategies": [
     "turnaround"
    ],
    "hits": [
@@ -90,14 +93,62 @@
      "data_quality": 1.0,
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
+   ]
+  },
+  {
+   "symbol": "PRESTIGE",
+   "score": 56.6,
+   "parts": {
+    "quality": 50.2,
+    "evidence": 45.9,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "C",
+   "strategies": [
+    "turnaround"
    ],
-   "ref_price": 390.75,
-   "date": "2026-12-19",
-   "causes": [
-    "dividend_split"
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ]
+  },
+  {
+   "symbol": "SIEMENS",
+   "score": 55.8,
+   "parts": {
+    "quality": 48.9,
+    "evidence": 45.9,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "C",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
    ]
   }
  ],
- "watch": [],
  "alerts": []
 }
