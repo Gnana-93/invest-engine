@@ -35348,7 +35348,7 @@
    ],
    "fwd_30d": -11.0,
    "fwd_90d": null,
-   "faded": null,
+   "faded": true,
    "recorded": "2026-10-14"
   },
   {
@@ -35370,7 +35370,7 @@
    ],
    "fwd_30d": -0.53,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-14"
   },
   {
@@ -36162,7 +36162,7 @@
    ],
    "fwd_30d": -21.23,
    "fwd_90d": null,
-   "faded": null,
+   "faded": true,
    "recorded": "2026-10-15"
   },
   {
@@ -36184,7 +36184,7 @@
    ],
    "fwd_30d": -5.03,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-15"
   },
   {
@@ -36206,7 +36206,7 @@
    ],
    "fwd_30d": 30.54,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-15"
   },
   {
@@ -36228,7 +36228,7 @@
    ],
    "fwd_30d": -4.48,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-15"
   },
   {
@@ -36250,7 +36250,7 @@
    ],
    "fwd_30d": -2.15,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-15"
   },
   {
@@ -36712,7 +36712,7 @@
    ],
    "fwd_30d": 7.07,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-16"
   },
   {
@@ -37284,7 +37284,7 @@
    ],
    "fwd_30d": 4.67,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-17"
   },
   {
@@ -38771,7 +38771,7 @@
    "causes": [],
    "fwd_30d": 13.42,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-22"
   },
   {
@@ -38790,7 +38790,7 @@
    "causes": [],
    "fwd_30d": 0.48,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-22"
   },
   {
@@ -38809,7 +38809,7 @@
    "causes": [],
    "fwd_30d": 16.24,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-22"
   },
   {
@@ -38828,7 +38828,7 @@
    "causes": [],
    "fwd_30d": -1.28,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-22"
   },
   {
@@ -38847,7 +38847,7 @@
    "causes": [],
    "fwd_30d": 2.58,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-22"
   },
   {
@@ -39661,7 +39661,7 @@
    ],
    "fwd_30d": -2.16,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-23"
   },
   {
@@ -39683,7 +39683,7 @@
    ],
    "fwd_30d": 0.72,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-23"
   },
   {
@@ -41509,7 +41509,7 @@
    ],
    "fwd_30d": 16.84,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-23"
   },
   {
@@ -41531,7 +41531,7 @@
    ],
    "fwd_30d": 8.39,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-23"
   },
   {
@@ -41553,7 +41553,7 @@
    ],
    "fwd_30d": 23.04,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-23"
   },
   {
@@ -41575,7 +41575,7 @@
    ],
    "fwd_30d": 5.09,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-23"
   },
   {
@@ -41597,7 +41597,7 @@
    ],
    "fwd_30d": 26.94,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-23"
   },
   {
@@ -43512,7 +43512,7 @@
    ],
    "fwd_30d": -3.74,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-28"
   },
   {
@@ -43534,7 +43534,7 @@
    ],
    "fwd_30d": 26.08,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-28"
   },
   {
@@ -44569,7 +44569,7 @@
    ],
    "fwd_30d": -12.61,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-29"
   },
   {
@@ -44591,7 +44591,7 @@
    ],
    "fwd_30d": 21.94,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-29"
   },
   {
@@ -44613,7 +44613,7 @@
    ],
    "fwd_30d": -2.13,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-29"
   },
   {
@@ -46766,7 +46766,7 @@
    ],
    "fwd_30d": -3.57,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-31"
   },
   {
@@ -46787,7 +46787,7 @@
    ],
    "fwd_30d": 3.74,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-31"
   },
   {
@@ -46808,7 +46808,7 @@
    ],
    "fwd_30d": -5.48,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-31"
   },
   {
@@ -46829,7 +46829,7 @@
    ],
    "fwd_30d": -2.08,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-31"
   },
   {
@@ -46850,7 +46850,7 @@
    ],
    "fwd_30d": 2.09,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-10-31"
   },
   {
@@ -46869,7 +46869,7 @@
    "causes": [
     "dividend_split"
    ],
-   "fwd_30d": null,
+   "fwd_30d": 1.53,
    "fwd_90d": null,
    "faded": null,
    "recorded": "2026-10-31"
@@ -46890,7 +46890,7 @@
    "causes": [
     "dividend_split"
    ],
-   "fwd_30d": null,
+   "fwd_30d": -6.8,
    "fwd_90d": null,
    "faded": null,
    "recorded": "2026-10-31"
@@ -47082,7 +47082,7 @@
    "causes": [],
    "fwd_30d": 32.87,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-01"
   },
   {
@@ -47099,7 +47099,7 @@
    "volume_x": 6.7,
    "confirmed": true,
    "causes": [],
-   "fwd_30d": null,
+   "fwd_30d": -0.54,
    "fwd_90d": null,
    "faded": null,
    "recorded": "2026-11-01"
@@ -48783,7 +48783,7 @@
    ],
    "fwd_30d": -0.46,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-03"
   },
   {
@@ -48804,7 +48804,7 @@
    ],
    "fwd_30d": -11.66,
    "fwd_90d": null,
-   "faded": null,
+   "faded": true,
    "recorded": "2026-11-03"
   },
   {
@@ -48825,7 +48825,7 @@
    ],
    "fwd_30d": 18.1,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-03"
   },
   {
@@ -48846,7 +48846,7 @@
    ],
    "fwd_30d": 7.15,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-03"
   },
   {
@@ -48865,7 +48865,7 @@
    "causes": [
     "dividend_split"
    ],
-   "fwd_30d": null,
+   "fwd_30d": -3.32,
    "fwd_90d": null,
    "faded": null,
    "recorded": "2026-11-03"
@@ -49623,7 +49623,7 @@
    ],
    "fwd_30d": -5.43,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-04"
   },
   {
@@ -49644,7 +49644,7 @@
    ],
    "fwd_30d": 8.07,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-04"
   },
   {
@@ -49684,7 +49684,7 @@
    "causes": [
     "dividend_split"
    ],
-   "fwd_30d": null,
+   "fwd_30d": -11.34,
    "fwd_90d": null,
    "faded": null,
    "recorded": "2026-11-04"
@@ -50528,7 +50528,7 @@
    "causes": [],
    "fwd_30d": 15.49,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-05"
   },
   {
@@ -52373,7 +52373,7 @@
    "causes": [],
    "fwd_30d": -7.35,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-06"
   },
   {
@@ -52392,7 +52392,7 @@
    "causes": [],
    "fwd_30d": -17.97,
    "fwd_90d": null,
-   "faded": null,
+   "faded": true,
    "recorded": "2026-11-06"
   },
   {
@@ -52411,7 +52411,7 @@
    "causes": [],
    "fwd_30d": -10.34,
    "fwd_90d": null,
-   "faded": null,
+   "faded": true,
    "recorded": "2026-11-06"
   },
   {
@@ -52430,7 +52430,7 @@
    "causes": [],
    "fwd_30d": -9.2,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-06"
   },
   {
@@ -52449,7 +52449,7 @@
    "causes": [],
    "fwd_30d": 9.95,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-06"
   },
   {
@@ -52468,7 +52468,7 @@
    "causes": [],
    "fwd_30d": -6.25,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-06"
   },
   {
@@ -52485,7 +52485,7 @@
    "volume_x": 3.58,
    "confirmed": true,
    "causes": [],
-   "fwd_30d": null,
+   "fwd_30d": 12.73,
    "fwd_90d": null,
    "faded": null,
    "recorded": "2026-11-06"
@@ -54608,7 +54608,7 @@
    ],
    "fwd_30d": 5.46,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-07"
   },
   {
@@ -54629,7 +54629,7 @@
    ],
    "fwd_30d": 8.69,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-07"
   },
   {
@@ -54650,7 +54650,7 @@
    ],
    "fwd_30d": 15.24,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-07"
   },
   {
@@ -54671,7 +54671,7 @@
    ],
    "fwd_30d": -13.41,
    "fwd_90d": null,
-   "faded": null,
+   "faded": true,
    "recorded": "2026-11-07"
   },
   {
@@ -54692,7 +54692,7 @@
    ],
    "fwd_30d": -0.31,
    "fwd_90d": null,
-   "faded": null,
+   "faded": false,
    "recorded": "2026-11-07"
   },
   {
@@ -87091,31 +87091,787 @@
    "fwd_90d": null,
    "faded": null,
    "recorded": "2026-12-23"
+  },
+  {
+   "symbol": "AARTIIND",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -5.04,
+   "ret_5d": -1.54,
+   "ret_21d": -2.7,
+   "trigger_ret": -5.04,
+   "volume_x": 2.22,
+   "confirmed": true,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "move_date": "2026-12-22",
+   "kind": "monthly",
+   "regime": "trend",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -3.73,
+   "ret_5d": -8.13,
+   "ret_21d": -26.56,
+   "trigger_ret": -26.56,
+   "volume_x": 0.74,
+   "confirmed": false,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "AEGISLOG",
+   "move_date": "2026-12-22",
+   "kind": "monthly",
+   "regime": "trend",
+   "direction": "up",
+   "violent": false,
+   "ret_1d": 0.2,
+   "ret_5d": 7.4,
+   "ret_21d": 25.08,
+   "trigger_ret": 25.08,
+   "volume_x": 0.77,
+   "confirmed": false,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "ANGELONE",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -4.81,
+   "ret_5d": -5.9,
+   "ret_21d": 8.61,
+   "trigger_ret": -4.81,
+   "volume_x": 0.71,
+   "confirmed": false,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "ANURAS",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -6.26,
+   "ret_5d": -5.28,
+   "ret_21d": 1.59,
+   "trigger_ret": -6.26,
+   "volume_x": 1.62,
+   "confirmed": false,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "BEML",
+   "move_date": "2026-12-22",
+   "kind": "mom63_1",
+   "regime": "mom63_1",
+   "direction": "up",
+   "ret_1d": 2.08,
+   "ret_5d": 3.04,
+   "ret_21d": 19.03,
+   "trigger_ret": 16.85,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "BLS",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -5.77,
+   "ret_5d": 17.52,
+   "ret_21d": 24.54,
+   "trigger_ret": -5.77,
+   "volume_x": 1.43,
+   "confirmed": false,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "BELRISE",
+   "move_date": "2026-12-22",
+   "kind": "corpact",
+   "regime": "corpact",
+   "direction": "down",
+   "ret_1d": -0.3,
+   "ret_5d": 15.27,
+   "ret_21d": 17.99,
+   "trigger_ret": -0.3,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "BHARATCOAL",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "up",
+   "violent": false,
+   "ret_1d": 4.21,
+   "ret_5d": -0.14,
+   "ret_21d": -3.38,
+   "trigger_ret": 4.21,
+   "volume_x": 24.76,
+   "confirmed": true,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "CGCL",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "down",
+   "violent": true,
+   "ret_1d": -16.49,
+   "ret_5d": -20.97,
+   "ret_21d": -15.22,
+   "trigger_ret": -16.49,
+   "volume_x": 4.4,
+   "confirmed": true,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "CENTRALBK",
+   "move_date": "2026-12-22",
+   "kind": "corpact",
+   "regime": "corpact",
+   "direction": "down",
+   "ret_1d": -0.85,
+   "ret_5d": -7.06,
+   "ret_21d": -8.09,
+   "trigger_ret": -0.85,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "CUB",
+   "move_date": "2026-12-22",
+   "kind": "corpact",
+   "regime": "corpact",
+   "direction": "up",
+   "ret_1d": 0.41,
+   "ret_5d": -4.12,
+   "ret_21d": -22.11,
+   "trigger_ret": 0.41,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "CUPID",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -6.67,
+   "ret_5d": -8.9,
+   "ret_21d": 10.19,
+   "trigger_ret": -6.67,
+   "volume_x": 1.6,
+   "confirmed": false,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "move_date": "2026-12-22",
+   "kind": "weekly",
+   "regime": "trend",
+   "direction": "up",
+   "violent": false,
+   "ret_1d": 1.53,
+   "ret_5d": 13.46,
+   "ret_21d": 25.03,
+   "trigger_ret": 13.46,
+   "volume_x": 0.99,
+   "confirmed": false,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "DIVISLAB",
+   "move_date": "2026-12-22",
+   "kind": "high52",
+   "regime": "high52",
+   "direction": "up",
+   "ret_1d": 2.57,
+   "ret_5d": 0.03,
+   "ret_21d": 15.59,
+   "trigger_ret": 0.0,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "GRAPHITE",
+   "move_date": "2026-12-22",
+   "kind": "corpact",
+   "regime": "corpact",
+   "direction": "down",
+   "ret_1d": -2.98,
+   "ret_5d": 2.81,
+   "ret_21d": 4.23,
+   "trigger_ret": -2.98,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "IIFL",
+   "move_date": "2026-12-22",
+   "kind": "weekly",
+   "regime": "trend",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -3.1,
+   "ret_5d": -15.54,
+   "ret_21d": -27.43,
+   "trigger_ret": -15.54,
+   "volume_x": 6.18,
+   "confirmed": true,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "LTTS",
+   "move_date": "2026-12-22",
+   "kind": "high52",
+   "regime": "high52",
+   "direction": "up",
+   "ret_1d": 4.46,
+   "ret_5d": 5.22,
+   "ret_21d": 15.37,
+   "trigger_ret": 0.0,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "LGEINDIA",
+   "move_date": "2026-12-22",
+   "kind": "corpact",
+   "regime": "corpact",
+   "direction": "down",
+   "ret_1d": -0.29,
+   "ret_5d": -5.93,
+   "ret_21d": -4.65,
+   "trigger_ret": -0.29,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "move_date": "2026-12-22",
+   "kind": "high52",
+   "regime": "high52",
+   "direction": "up",
+   "ret_1d": 6.3,
+   "ret_5d": 1.19,
+   "ret_21d": 24.64,
+   "trigger_ret": 0.0,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "MANKIND",
+   "move_date": "2026-12-22",
+   "kind": "high52",
+   "regime": "high52",
+   "direction": "down",
+   "ret_1d": -0.17,
+   "ret_5d": -1.07,
+   "ret_21d": 4.76,
+   "trigger_ret": -1.44,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "NAVINFLUOR",
+   "move_date": "2026-12-22",
+   "kind": "mom63_1",
+   "regime": "mom63_1",
+   "direction": "up",
+   "ret_1d": -0.85,
+   "ret_5d": -1.19,
+   "ret_21d": 15.47,
+   "trigger_ret": 35.35,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "PARADEEP",
+   "move_date": "2026-12-22",
+   "kind": "corpact",
+   "regime": "corpact",
+   "direction": "down",
+   "ret_1d": -1.35,
+   "ret_5d": 0.02,
+   "ret_21d": 3.18,
+   "trigger_ret": -1.35,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "PATANJALI",
+   "move_date": "2026-12-22",
+   "kind": "monthly",
+   "regime": "trend",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -1.7,
+   "ret_5d": -8.71,
+   "ret_21d": -25.58,
+   "trigger_ret": -25.58,
+   "volume_x": 0.62,
+   "confirmed": false,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "POONAWALLA",
+   "move_date": "2026-12-22",
+   "kind": "mom63_1",
+   "regime": "mom63_1",
+   "direction": "up",
+   "ret_1d": -1.78,
+   "ret_5d": 0.53,
+   "ret_21d": 1.88,
+   "trigger_ret": 16.9,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "REDINGTON",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "up",
+   "violent": false,
+   "ret_1d": 4.7,
+   "ret_5d": 4.36,
+   "ret_21d": -3.09,
+   "trigger_ret": 4.7,
+   "volume_x": 2.41,
+   "confirmed": true,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "SJVN",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "up",
+   "violent": true,
+   "ret_1d": 19.98,
+   "ret_5d": 15.62,
+   "ret_21d": 14.41,
+   "trigger_ret": 19.98,
+   "volume_x": 21.77,
+   "confirmed": true,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "SRF",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -4.42,
+   "ret_5d": -5.44,
+   "ret_21d": 0.41,
+   "trigger_ret": -4.42,
+   "volume_x": 2.13,
+   "confirmed": true,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -4.51,
+   "ret_5d": -8.76,
+   "ret_21d": -4.66,
+   "trigger_ret": -4.51,
+   "volume_x": 0.78,
+   "confirmed": false,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "SCI",
+   "move_date": "2026-12-22",
+   "kind": "spike",
+   "regime": "spike",
+   "direction": "up",
+   "violent": true,
+   "ret_1d": 12.87,
+   "ret_5d": -1.23,
+   "ret_21d": -9.4,
+   "trigger_ret": 12.87,
+   "volume_x": 48.61,
+   "confirmed": true,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "TEGA",
+   "move_date": "2026-12-22",
+   "kind": "corpact",
+   "regime": "corpact",
+   "direction": "down",
+   "ret_1d": -2.77,
+   "ret_5d": -9.78,
+   "ret_21d": -12.25,
+   "trigger_ret": -2.77,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "URBANCO",
+   "move_date": "2026-12-22",
+   "kind": "mom63_1",
+   "regime": "mom63_1",
+   "direction": "up",
+   "ret_1d": -2.67,
+   "ret_5d": 2.46,
+   "ret_21d": 17.54,
+   "trigger_ret": 17.78,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "VOGL",
+   "move_date": "2026-12-22",
+   "kind": "weekly",
+   "regime": "trend",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -3.74,
+   "ret_5d": -18.66,
+   "ret_21d": -18.77,
+   "trigger_ret": -18.66,
+   "volume_x": 2.39,
+   "confirmed": true,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "WAAREEENER",
+   "move_date": "2026-12-22",
+   "kind": "weekly",
+   "regime": "trend",
+   "direction": "down",
+   "violent": false,
+   "ret_1d": -3.83,
+   "ret_5d": -18.04,
+   "ret_21d": -21.84,
+   "trigger_ret": -18.04,
+   "volume_x": 4.2,
+   "confirmed": true,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "move_date": "2026-12-22",
+   "kind": "corpact",
+   "regime": "corpact",
+   "direction": "down",
+   "ret_1d": -5.14,
+   "ret_5d": -10.27,
+   "ret_21d": -2.82,
+   "trigger_ret": -5.14,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
+  },
+  {
+   "symbol": "ZYDUSWELL",
+   "move_date": "2026-12-22",
+   "kind": "corpact",
+   "regime": "corpact",
+   "direction": "down",
+   "ret_1d": -3.53,
+   "ret_5d": 4.23,
+   "ret_21d": -1.29,
+   "trigger_ret": -3.53,
+   "violent": false,
+   "volume_x": null,
+   "confirmed": null,
+   "causes": [
+    "dividend_split"
+   ],
+   "fwd_30d": null,
+   "fwd_90d": null,
+   "faded": null,
+   "recorded": "2026-12-24"
   }
  ],
  "signals": {
   "spike": {
    "__base__": {
-    "n": 679,
-    "hit_rate": 0.303,
-    "raw_hits": 204,
-    "consistency": 0.341,
+    "n": 726,
+    "hit_rate": 0.297,
+    "raw_hits": 214,
+    "consistency": 0.377,
     "fades": 0,
     "base": true
    },
    "dividend_split:down": {
-    "n": 213,
-    "hit_rate": 0.285,
-    "raw_hits": 59,
-    "consistency": 0.533,
+    "n": 229,
+    "hit_rate": 0.278,
+    "raw_hits": 62,
+    "consistency": 0.583,
     "fades": 0
    },
    "dividend_split:up": {
-    "n": 189,
-    "hit_rate": 0.35,
-    "raw_hits": 65,
-    "consistency": 0.158,
-    "fades": 44
+    "n": 208,
+    "hit_rate": 0.343,
+    "raw_hits": 70,
+    "consistency": 0.192,
+    "fades": 48
    },
    "rating:up": {
     "n": 2,
@@ -87125,18 +87881,18 @@
     "fades": 1
    },
    "results:down": {
-    "n": 123,
-    "hit_rate": 0.26,
-    "raw_hits": 30,
-    "consistency": 0.71,
+    "n": 135,
+    "hit_rate": 0.252,
+    "raw_hits": 32,
+    "consistency": 0.765,
     "fades": 0
    },
    "results:up": {
-    "n": 102,
-    "hit_rate": 0.4,
-    "raw_hits": 40,
-    "consistency": 0.137,
-    "fades": 22
+    "n": 111,
+    "hit_rate": 0.387,
+    "raw_hits": 42,
+    "consistency": 0.143,
+    "fades": 24
    },
    "regulatory:down": {
     "n": 1,
@@ -87208,10 +87964,10 @@
   },
   "high52": {
    "__base__": {
-    "n": 72,
-    "hit_rate": 0.287,
-    "raw_hits": 19,
-    "consistency": 0.333,
+    "n": 73,
+    "hit_rate": 0.296,
+    "raw_hits": 20,
+    "consistency": 0.297,
     "fades": 0,
     "base": true
    },
@@ -87230,10 +87986,10 @@
     "fades": 0
    },
    "dividend_split:up": {
-    "n": 19,
-    "hit_rate": 0.407,
-    "raw_hits": 7,
-    "consistency": 0.0,
+    "n": 20,
+    "hit_rate": 0.429,
+    "raw_hits": 8,
+    "consistency": 0.2,
     "fades": 0
    },
    "results:up": {
@@ -87246,10 +88002,10 @@
   },
   "mom63_1": {
    "__base__": {
-    "n": 141,
-    "hit_rate": 0.248,
-    "raw_hits": 33,
-    "consistency": 0.493,
+    "n": 143,
+    "hit_rate": 0.252,
+    "raw_hits": 34,
+    "consistency": 0.472,
     "fades": 0,
     "base": true
    },
@@ -87261,10 +88017,10 @@
     "fades": 0
    },
    "dividend_split:up": {
-    "n": 28,
-    "hit_rate": 0.417,
+    "n": 29,
+    "hit_rate": 0.405,
     "raw_hits": 11,
-    "consistency": 0.143,
+    "consistency": 0.2,
     "fades": 0
    },
    "management:up": {
@@ -87328,6 +88084,6 @@
    }
   }
  },
- "updated": "2026-12-23T01:22:40.892681",
- "backfill_cursor": 497
+ "updated": "2026-12-24T01:26:57.258182",
+ "backfill_cursor": 17
 }

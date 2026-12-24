@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "buy": [
   {
-   "symbol": "ITC",
-   "score": 66.2,
+   "symbol": "PVRINOX",
+   "score": 66.9,
    "parts": {
-    "quality": 66.2,
+    "quality": 67.4,
     "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -27,40 +27,8 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 301.0,
-   "date": "2026-12-23",
-   "causes": [
-    "dividend_split"
-   ]
-  },
-  {
-   "symbol": "ADANIPORTS",
-   "score": 65.5,
-   "parts": {
-    "quality": 65.1,
-    "evidence": 45.9,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 1816.2,
-   "date": "2026-12-23",
+   "ref_price": 1640.8,
+   "date": "2026-12-24",
    "causes": [
     "dividend_split"
    ]
@@ -68,65 +36,11 @@
  ],
  "watch": [
   {
-   "symbol": "HDFCAMC",
-   "score": 52.2,
+   "symbol": "DELHIVERY",
+   "score": 48.9,
    "parts": {
-    "quality": 55.8,
-    "evidence": 15.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ]
-  },
-  {
-   "symbol": "GRSE",
-   "score": 48.0,
-   "parts": {
-    "quality": 48.8,
-    "evidence": 15.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ]
-  },
-  {
-   "symbol": "TBOTEK",
-   "score": 46.5,
-   "parts": {
-    "quality": 46.2,
-    "evidence": 15.0,
+    "quality": 37.4,
+    "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
