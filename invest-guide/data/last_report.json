@@ -1,12 +1,12 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "buy": [
   {
-   "symbol": "PVRINOX",
-   "score": 66.9,
+   "symbol": "JSWENERGY",
+   "score": 72.4,
    "parts": {
-    "quality": 67.4,
-    "evidence": 45.9,
+    "quality": 74.8,
+    "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
@@ -27,21 +27,140 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 1640.8,
-   "date": "2026-12-24",
-   "causes": [
-    "dividend_split"
-   ]
+   "ref_price": 484.75,
+   "date": "2026-12-25",
+   "causes": []
+  },
+  {
+   "symbol": "GAIL",
+   "score": 71.8,
+   "parts": {
+    "quality": 73.8,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "deep_value"
+   ],
+   "hits": [
+    {
+     "strategy": "deep_value",
+     "criteria_passed": [
+      "pe <= max",
+      "pb <= max",
+      "debt_equity <= max",
+      "earnings stabilizing"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0
+    }
+   ],
+   "ref_price": 182.7,
+   "date": "2026-12-25",
+   "causes": []
+  },
+  {
+   "symbol": "MAXHEALTH",
+   "score": 64.4,
+   "parts": {
+    "quality": 61.6,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 1109.0,
+   "date": "2026-12-25",
+   "causes": []
+  },
+  {
+   "symbol": "NAM-INDIA",
+   "score": 61.4,
+   "parts": {
+    "quality": 56.6,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 983.05,
+   "date": "2026-12-25",
+   "causes": []
+  },
+  {
+   "symbol": "CIPLA",
+   "score": 60.3,
+   "parts": {
+    "quality": 54.6,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 1564.5,
+   "date": "2026-12-25",
+   "causes": []
   }
  ],
  "watch": [
   {
-   "symbol": "DELHIVERY",
-   "score": 48.9,
+   "symbol": "ABREL",
+   "score": 59.4,
    "parts": {
-    "quality": 37.4,
-    "evidence": 45.9,
-    "data_quality": 100.0,
+    "quality": 54.9,
+    "evidence": 50.0,
+    "data_quality": 90.0,
     "liquidity": 100.0
    },
    "band": "C",
@@ -57,7 +176,7 @@
      ],
      "criteria_unknown": [],
      "bonus": 0,
-     "data_quality": 1.0,
+     "data_quality": 0.9,
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ]
