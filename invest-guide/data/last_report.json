@@ -1,20 +1,35 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "buy": [
   {
-   "symbol": "JSWENERGY",
-   "score": 72.4,
+   "symbol": "FINCABLES",
+   "score": 75.4,
    "parts": {
-    "quality": 74.8,
+    "quality": 79.9,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
-   "band": "B",
+   "band": "A",
    "strategies": [
+    "quality_compounder",
     "turnaround"
    ],
    "hits": [
+    {
+     "strategy": "quality_compounder",
+     "criteria_passed": [
+      "roce_est >= min",
+      "debt_equity <= max",
+      "rev_growth >= min",
+      "earn_growth >= min",
+      "opm >= min",
+      "fcf positive"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0
+    },
     {
      "strategy": "turnaround",
      "criteria_passed": [
@@ -27,15 +42,15 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 484.75,
-   "date": "2026-12-25",
+   "ref_price": 1000.7,
+   "date": "2026-12-26",
    "causes": []
   },
   {
-   "symbol": "GAIL",
-   "score": 71.8,
+   "symbol": "SUNTV",
+   "score": 67.9,
    "parts": {
-    "quality": 73.8,
+    "quality": 67.4,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -58,15 +73,15 @@
      "data_quality": 1.0
     }
    ],
-   "ref_price": 182.7,
-   "date": "2026-12-25",
+   "ref_price": 553.4,
+   "date": "2026-12-26",
    "causes": []
   },
   {
-   "symbol": "MAXHEALTH",
-   "score": 64.4,
+   "symbol": "INTELLECT",
+   "score": 67.5,
    "parts": {
-    "quality": 61.6,
+    "quality": 66.7,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -88,15 +103,15 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 1109.0,
-   "date": "2026-12-25",
+   "ref_price": 480.5,
+   "date": "2026-12-26",
    "causes": []
   },
   {
-   "symbol": "NAM-INDIA",
-   "score": 61.4,
+   "symbol": "ENGINERSIN",
+   "score": 62.8,
    "parts": {
-    "quality": 56.6,
+    "quality": 58.8,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -118,69 +133,11 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 983.05,
-   "date": "2026-12-25",
-   "causes": []
-  },
-  {
-   "symbol": "CIPLA",
-   "score": 60.3,
-   "parts": {
-    "quality": 54.6,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 1564.5,
-   "date": "2026-12-25",
+   "ref_price": 333.65,
+   "date": "2026-12-26",
    "causes": []
   }
  ],
- "watch": [
-  {
-   "symbol": "ABREL",
-   "score": 59.4,
-   "parts": {
-    "quality": 54.9,
-    "evidence": 50.0,
-    "data_quality": 90.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 0.9,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ]
-  }
- ],
+ "watch": [],
  "alerts": []
 }
