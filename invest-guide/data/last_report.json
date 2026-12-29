@@ -1,11 +1,11 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "buy": [
   {
-   "symbol": "CDSL",
-   "score": 65.7,
+   "symbol": "CHOICEIN",
+   "score": 68.2,
    "parts": {
-    "quality": 65.4,
+    "quality": 69.5,
     "evidence": 45.9,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -27,45 +27,41 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 1368.0,
-   "date": "2026-12-28",
-   "causes": [
-    "dividend_split"
-   ]
-  },
-  {
-   "symbol": "CGPOWER",
-   "score": 60.8,
-   "parts": {
-    "quality": 57.1,
-    "evidence": 45.9,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "B",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ],
-   "ref_price": 777.9,
-   "date": "2026-12-28",
+   "ref_price": 364.6,
+   "date": "2026-12-29",
    "causes": [
     "dividend_split"
    ]
   }
  ],
- "watch": [],
+ "watch": [
+  {
+   "symbol": "ITC",
+   "score": 56.2,
+   "parts": {
+    "quality": 62.4,
+    "evidence": 15.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "C",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ]
+  }
+ ],
  "alerts": []
 }
