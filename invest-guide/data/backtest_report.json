@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T03:43:34.991865",
+ "generated": "2026-12-30T01:54:15.495192",
  "universe_symbols": 150,
  "symbols_with_events": 150,
- "total_evaluable_events": 2087,
+ "total_evaluable_events": 2084,
  "method": "evicting detectors, no lookahead, real cached NSE data",
  "regimes": {
   "spike": {
-   "n": 1125,
+   "n": 1124,
    "hit_rate": 0.335,
    "raw_hits": 375,
-   "raw_rate": 0.333,
-   "avg_fwd": 3.92,
-   "consistency": 0.417
+   "raw_rate": 0.334,
+   "avg_fwd": 3.93,
+   "consistency": 0.416
   },
   "trend": {
    "n": 209,
@@ -22,12 +22,12 @@
    "consistency": 0.276
   },
   "high52": {
-   "n": 202,
-   "hit_rate": 0.371,
-   "raw_hits": 74,
-   "raw_rate": 0.366,
-   "avg_fwd": 1.65,
-   "consistency": 0.069
+   "n": 200,
+   "hit_rate": 0.37,
+   "raw_hits": 73,
+   "raw_rate": 0.365,
+   "avg_fwd": 1.77,
+   "consistency": 0.08
   },
   "mom63_1": {
    "n": 551,
@@ -40,12 +40,12 @@
  },
  "signals": {
   "high52:high52": {
-   "n": 202,
-   "hit_rate": 0.371,
-   "raw_hits": 74,
-   "raw_rate": 0.366,
-   "avg_fwd": 1.65,
-   "consistency": 0.069
+   "n": 200,
+   "hit_rate": 0.37,
+   "raw_hits": 73,
+   "raw_rate": 0.365,
+   "avg_fwd": 1.77,
+   "consistency": 0.08
   },
   "high52:high52+vol": {
    "n": 88,
@@ -56,12 +56,12 @@
    "consistency": 0.045
   },
   "high52:high52-vol": {
-   "n": 114,
-   "hit_rate": 0.352,
-   "raw_hits": 39,
-   "raw_rate": 0.342,
-   "avg_fwd": 0.96,
-   "consistency": 0.172
+   "n": 112,
+   "hit_rate": 0.35,
+   "raw_hits": 38,
+   "raw_rate": 0.339,
+   "avg_fwd": 1.15,
+   "consistency": 0.179
   },
   "mom63_1:mom63_1": {
    "n": 551,
@@ -88,20 +88,20 @@
    "consistency": 0.261
   },
   "spike:spike": {
-   "n": 1125,
+   "n": 1124,
    "hit_rate": 0.335,
    "raw_hits": 375,
-   "raw_rate": 0.333,
-   "avg_fwd": 3.92,
-   "consistency": 0.417
+   "raw_rate": 0.334,
+   "avg_fwd": 3.93,
+   "consistency": 0.416
   },
   "spike:spike+vol": {
-   "n": 611,
+   "n": 610,
    "hit_rate": 0.33,
    "raw_hits": 200,
-   "raw_rate": 0.327,
-   "avg_fwd": 1.94,
-   "consistency": 0.385
+   "raw_rate": 0.328,
+   "avg_fwd": 1.95,
+   "consistency": 0.383
   },
   "spike:spike-vol": {
    "n": 514,
@@ -112,11 +112,11 @@
    "consistency": 0.395
   },
   "spike:violent": {
-   "n": 90,
-   "hit_rate": 0.347,
+   "n": 89,
+   "hit_rate": 0.351,
    "raw_hits": 30,
-   "raw_rate": 0.333,
-   "avg_fwd": 2.31,
+   "raw_rate": 0.337,
+   "avg_fwd": 2.4,
    "consistency": 0.378
   },
   "trend:monthly": {
