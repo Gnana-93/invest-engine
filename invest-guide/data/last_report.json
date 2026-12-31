@@ -1,66 +1,76 @@
 {
- "date": "2026-12-30",
- "buy": [],
+ "date": "2026-12-31",
+ "buy": [
+  {
+   "symbol": "TENNIND",
+   "score": 67.5,
+   "parts": {
+    "quality": 66.7,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "quality_compounder"
+   ],
+   "hits": [
+    {
+     "strategy": "quality_compounder",
+     "criteria_passed": [
+      "roce_est >= min",
+      "debt_equity <= max",
+      "rev_growth >= min",
+      "earn_growth >= min",
+      "opm >= min",
+      "fcf positive"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0
+    }
+   ],
+   "ref_price": 513.8,
+   "date": "2026-12-31",
+   "causes": []
+  },
+  {
+   "symbol": "ECLERX",
+   "score": 65.6,
+   "parts": {
+    "quality": 63.5,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 1596.1,
+   "date": "2026-12-31",
+   "causes": []
+  }
+ ],
  "watch": [
   {
-   "symbol": "BHEL",
-   "score": 59.3,
+   "symbol": "CARBORUNIV",
+   "score": 53.5,
    "parts": {
-    "quality": 52.9,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ]
-  },
-  {
-   "symbol": "BHARATFORG",
-   "score": 55.3,
-   "parts": {
-    "quality": 46.3,
-    "evidence": 50.0,
-    "data_quality": 100.0,
-    "liquidity": 100.0
-   },
-   "band": "C",
-   "strategies": [
-    "turnaround"
-   ],
-   "hits": [
-    {
-     "strategy": "turnaround",
-     "criteria_passed": [
-      "margins improving",
-      "not loss-making"
-     ],
-     "criteria_unknown": [],
-     "bonus": 0,
-     "data_quality": 1.0,
-     "risk_flag": "debt_watch: verify D/E and pledge before acting"
-    }
-   ]
-  },
-  {
-   "symbol": "THERMAX",
-   "score": 50.4,
-   "parts": {
-    "quality": 38.1,
+    "quality": 43.4,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
