@@ -1,18 +1,19 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "buy": [
   {
-   "symbol": "TENNIND",
-   "score": 67.5,
+   "symbol": "ZENTEC",
+   "score": 75.2,
    "parts": {
-    "quality": 66.7,
+    "quality": 79.5,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
    },
-   "band": "B",
+   "band": "A",
    "strategies": [
-    "quality_compounder"
+    "quality_compounder",
+    "turnaround"
    ],
    "hits": [
     {
@@ -28,17 +29,28 @@
      "criteria_unknown": [],
      "bonus": 0,
      "data_quality": 1.0
+    },
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 513.8,
-   "date": "2026-12-31",
+   "ref_price": 1773.1,
+   "date": "2027-01-01",
    "causes": []
   },
   {
-   "symbol": "ECLERX",
-   "score": 65.6,
+   "symbol": "JMFINANCIL",
+   "score": 70.4,
    "parts": {
-    "quality": 63.5,
+    "quality": 71.5,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -60,17 +72,44 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 1596.1,
-   "date": "2026-12-31",
+   "ref_price": 110.62,
+   "date": "2027-01-01",
    "causes": []
   }
  ],
  "watch": [
   {
-   "symbol": "CARBORUNIV",
-   "score": 53.5,
+   "symbol": "ITCHOTELS",
+   "score": 59.6,
    "parts": {
-    "quality": 43.4,
+    "quality": 53.5,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "C",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ]
+  },
+  {
+   "symbol": "COHANCE",
+   "score": 48.0,
+   "parts": {
+    "quality": 34.2,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0

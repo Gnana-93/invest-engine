@@ -1,176 +1,176 @@
 {
- "generated": "2026-12-31T01:44:21.436276",
+ "generated": "2027-01-01T01:56:23.366731",
  "universe_symbols": 150,
- "symbols_with_events": 150,
- "total_evaluable_events": 2089,
+ "symbols_with_events": 149,
+ "total_evaluable_events": 2078,
  "method": "evicting detectors, no lookahead, real cached NSE data",
  "regimes": {
   "spike": {
-   "n": 1126,
-   "hit_rate": 0.334,
+   "n": 1117,
+   "hit_rate": 0.337,
    "raw_hits": 375,
-   "raw_rate": 0.333,
-   "avg_fwd": 3.91,
-   "consistency": 0.421
+   "raw_rate": 0.336,
+   "avg_fwd": 3.84,
+   "consistency": 0.417
   },
   "trend": {
-   "n": 209,
-   "hit_rate": 0.318,
+   "n": 207,
+   "hit_rate": 0.321,
    "raw_hits": 65,
-   "raw_rate": 0.311,
-   "avg_fwd": 13.62,
+   "raw_rate": 0.314,
+   "avg_fwd": 13.14,
    "consistency": 0.276
   },
   "high52": {
    "n": 202,
-   "hit_rate": 0.371,
-   "raw_hits": 74,
-   "raw_rate": 0.366,
-   "avg_fwd": 1.66,
+   "hit_rate": 0.381,
+   "raw_hits": 76,
+   "raw_rate": 0.376,
+   "avg_fwd": 1.6,
    "consistency": 0.069
   },
   "mom63_1": {
    "n": 552,
-   "hit_rate": 0.341,
-   "raw_hits": 187,
-   "raw_rate": 0.339,
-   "avg_fwd": 2.25,
-   "consistency": 0.242
+   "hit_rate": 0.332,
+   "raw_hits": 182,
+   "raw_rate": 0.33,
+   "avg_fwd": 2.14,
+   "consistency": 0.254
   }
  },
  "signals": {
   "high52:high52": {
    "n": 202,
-   "hit_rate": 0.371,
-   "raw_hits": 74,
-   "raw_rate": 0.366,
-   "avg_fwd": 1.66,
+   "hit_rate": 0.381,
+   "raw_hits": 76,
+   "raw_rate": 0.376,
+   "avg_fwd": 1.6,
    "consistency": 0.069
   },
   "high52:high52+vol": {
-   "n": 88,
-   "hit_rate": 0.406,
-   "raw_hits": 35,
-   "raw_rate": 0.398,
-   "avg_fwd": 2.55,
-   "consistency": 0.045
+   "n": 80,
+   "hit_rate": 0.432,
+   "raw_hits": 34,
+   "raw_rate": 0.425,
+   "avg_fwd": 2.7,
+   "consistency": 0.1
   },
   "high52:high52-vol": {
-   "n": 114,
-   "hit_rate": 0.352,
-   "raw_hits": 39,
-   "raw_rate": 0.342,
-   "avg_fwd": 0.97,
-   "consistency": 0.172
+   "n": 122,
+   "hit_rate": 0.354,
+   "raw_hits": 42,
+   "raw_rate": 0.344,
+   "avg_fwd": 0.88,
+   "consistency": 0.129
   },
   "mom63_1:mom63_1": {
    "n": 552,
-   "hit_rate": 0.341,
-   "raw_hits": 187,
-   "raw_rate": 0.339,
-   "avg_fwd": 2.25,
-   "consistency": 0.242
+   "hit_rate": 0.332,
+   "raw_hits": 182,
+   "raw_rate": 0.33,
+   "avg_fwd": 2.14,
+   "consistency": 0.254
   },
   "mom63_1:mom63_1+vol": {
-   "n": 38,
-   "hit_rate": 0.435,
-   "raw_hits": 16,
-   "raw_rate": 0.421,
-   "avg_fwd": 4.74,
-   "consistency": 0.053
+   "n": 41,
+   "hit_rate": 0.429,
+   "raw_hits": 17,
+   "raw_rate": 0.415,
+   "avg_fwd": 4.57,
+   "consistency": 0.048
   },
   "mom63_1:mom63_1-vol": {
-   "n": 514,
-   "hit_rate": 0.335,
-   "raw_hits": 171,
-   "raw_rate": 0.333,
-   "avg_fwd": 2.07,
-   "consistency": 0.264
+   "n": 511,
+   "hit_rate": 0.326,
+   "raw_hits": 165,
+   "raw_rate": 0.323,
+   "avg_fwd": 1.95,
+   "consistency": 0.273
   },
   "spike:spike": {
-   "n": 1126,
-   "hit_rate": 0.334,
+   "n": 1117,
+   "hit_rate": 0.337,
    "raw_hits": 375,
-   "raw_rate": 0.333,
-   "avg_fwd": 3.91,
-   "consistency": 0.421
+   "raw_rate": 0.336,
+   "avg_fwd": 3.84,
+   "consistency": 0.417
   },
   "spike:spike+vol": {
-   "n": 612,
-   "hit_rate": 0.329,
-   "raw_hits": 200,
-   "raw_rate": 0.327,
-   "avg_fwd": 1.94,
-   "consistency": 0.392
+   "n": 608,
+   "hit_rate": 0.328,
+   "raw_hits": 198,
+   "raw_rate": 0.326,
+   "avg_fwd": 1.88,
+   "consistency": 0.388
   },
   "spike:spike-vol": {
-   "n": 514,
-   "hit_rate": 0.343,
-   "raw_hits": 175,
-   "raw_rate": 0.34,
-   "avg_fwd": 6.27,
-   "consistency": 0.395
+   "n": 509,
+   "hit_rate": 0.35,
+   "raw_hits": 177,
+   "raw_rate": 0.348,
+   "avg_fwd": 6.18,
+   "consistency": 0.393
   },
   "spike:violent": {
-   "n": 91,
-   "hit_rate": 0.343,
-   "raw_hits": 30,
-   "raw_rate": 0.33,
-   "avg_fwd": 2.28,
-   "consistency": 0.391
+   "n": 89,
+   "hit_rate": 0.34,
+   "raw_hits": 29,
+   "raw_rate": 0.326,
+   "avg_fwd": 1.88,
+   "consistency": 0.422
   },
   "trend:monthly": {
-   "n": 37,
-   "hit_rate": 0.356,
+   "n": 39,
+   "hit_rate": 0.34,
    "raw_hits": 12,
-   "raw_rate": 0.324,
-   "avg_fwd": 12.22,
-   "consistency": 0.474
+   "raw_rate": 0.308,
+   "avg_fwd": 11.79,
+   "consistency": 0.5
   },
   "trend:monthly+vol": {
-   "n": 8,
-   "hit_rate": 0.375,
+   "n": 7,
+   "hit_rate": 0.4,
    "raw_hits": 2,
-   "raw_rate": 0.25,
-   "avg_fwd": 12.3,
+   "raw_rate": 0.286,
+   "avg_fwd": 15.81,
    "consistency": 0.0
   },
   "trend:monthly-vol": {
-   "n": 29,
-   "hit_rate": 0.378,
+   "n": 32,
+   "hit_rate": 0.35,
    "raw_hits": 10,
-   "raw_rate": 0.345,
-   "avg_fwd": 12.2,
-   "consistency": 0.6
+   "raw_rate": 0.312,
+   "avg_fwd": 10.91,
+   "consistency": 0.5
   },
   "trend:weekly": {
-   "n": 172,
-   "hit_rate": 0.317,
+   "n": 168,
+   "hit_rate": 0.324,
    "raw_hits": 53,
-   "raw_rate": 0.308,
-   "avg_fwd": 13.92,
-   "consistency": 0.233
+   "raw_rate": 0.315,
+   "avg_fwd": 13.45,
+   "consistency": 0.238
   },
   "trend:weekly+vol": {
-   "n": 66,
-   "hit_rate": 0.351,
-   "raw_hits": 22,
-   "raw_rate": 0.333,
-   "avg_fwd": 10.25,
-   "consistency": 0.152
+   "n": 70,
+   "hit_rate": 0.346,
+   "raw_hits": 23,
+   "raw_rate": 0.329,
+   "avg_fwd": 11.44,
+   "consistency": 0.2
   },
   "trend:weekly-vol": {
-   "n": 106,
-   "hit_rate": 0.307,
-   "raw_hits": 31,
-   "raw_rate": 0.292,
-   "avg_fwd": 16.21,
-   "consistency": 0.296
+   "n": 98,
+   "hit_rate": 0.321,
+   "raw_hits": 30,
+   "raw_rate": 0.306,
+   "avg_fwd": 14.88,
+   "consistency": 0.265
   }
  },
  "examples": [
-  "360ONE 2025-04-09 spike down (-4.6%/1d) \u2192 30d +24.8% = MISS",
-  "360ONE 2025-04-21 weekly up (+18.0%/5d) \u2192 90d +9.4% = MISS",
+  "360ONE 2025-04-11 spike up (+7.6%/1d) \u2192 30d +17.8% = HIT",
+  "360ONE 2025-04-22 weekly up (+16.5%/5d) \u2192 90d +0.4% = MISS",
   "360ONE 2025-06-05 spike up (+4.9%/1d) \u2192 30d +12.2% = HIT",
   "360ONE 2025-06-20 mom63_1 up (+2.0%/1d) \u2192 30d -7.5% = MISS",
   "360ONE 2025-07-22 spike down (-6.3%/1d) \u2192 30d -9.7% = HIT",
