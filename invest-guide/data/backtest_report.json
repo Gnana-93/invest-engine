@@ -1,131 +1,131 @@
 {
- "generated": "2027-01-01T01:56:23.366731",
+ "generated": "2027-01-02T02:00:27.802331",
  "universe_symbols": 150,
  "symbols_with_events": 149,
- "total_evaluable_events": 2078,
+ "total_evaluable_events": 2083,
  "method": "evicting detectors, no lookahead, real cached NSE data",
  "regimes": {
   "spike": {
-   "n": 1117,
-   "hit_rate": 0.337,
-   "raw_hits": 375,
-   "raw_rate": 0.336,
-   "avg_fwd": 3.84,
+   "n": 1118,
+   "hit_rate": 0.331,
+   "raw_hits": 369,
+   "raw_rate": 0.33,
+   "avg_fwd": 3.67,
    "consistency": 0.417
   },
   "trend": {
-   "n": 207,
+   "n": 210,
    "hit_rate": 0.321,
-   "raw_hits": 65,
+   "raw_hits": 66,
    "raw_rate": 0.314,
-   "avg_fwd": 13.14,
+   "avg_fwd": 12.58,
    "consistency": 0.276
   },
   "high52": {
    "n": 202,
-   "hit_rate": 0.381,
-   "raw_hits": 76,
-   "raw_rate": 0.376,
-   "avg_fwd": 1.6,
+   "hit_rate": 0.39,
+   "raw_hits": 78,
+   "raw_rate": 0.386,
+   "avg_fwd": 1.4,
    "consistency": 0.069
   },
   "mom63_1": {
-   "n": 552,
+   "n": 553,
    "hit_rate": 0.332,
    "raw_hits": 182,
-   "raw_rate": 0.33,
-   "avg_fwd": 2.14,
-   "consistency": 0.254
+   "raw_rate": 0.329,
+   "avg_fwd": 2.09,
+   "consistency": 0.252
   }
  },
  "signals": {
   "high52:high52": {
    "n": 202,
-   "hit_rate": 0.381,
-   "raw_hits": 76,
-   "raw_rate": 0.376,
-   "avg_fwd": 1.6,
+   "hit_rate": 0.39,
+   "raw_hits": 78,
+   "raw_rate": 0.386,
+   "avg_fwd": 1.4,
    "consistency": 0.069
   },
   "high52:high52+vol": {
-   "n": 80,
-   "hit_rate": 0.432,
+   "n": 79,
+   "hit_rate": 0.437,
    "raw_hits": 34,
-   "raw_rate": 0.425,
-   "avg_fwd": 2.7,
+   "raw_rate": 0.43,
+   "avg_fwd": 2.63,
    "consistency": 0.1
   },
   "high52:high52-vol": {
-   "n": 122,
-   "hit_rate": 0.354,
-   "raw_hits": 42,
-   "raw_rate": 0.344,
-   "avg_fwd": 0.88,
+   "n": 123,
+   "hit_rate": 0.366,
+   "raw_hits": 44,
+   "raw_rate": 0.358,
+   "avg_fwd": 0.61,
    "consistency": 0.129
   },
   "mom63_1:mom63_1": {
-   "n": 552,
+   "n": 553,
    "hit_rate": 0.332,
    "raw_hits": 182,
-   "raw_rate": 0.33,
-   "avg_fwd": 2.14,
-   "consistency": 0.254
+   "raw_rate": 0.329,
+   "avg_fwd": 2.09,
+   "consistency": 0.252
   },
   "mom63_1:mom63_1+vol": {
    "n": 41,
    "hit_rate": 0.429,
    "raw_hits": 17,
    "raw_rate": 0.415,
-   "avg_fwd": 4.57,
+   "avg_fwd": 4.41,
    "consistency": 0.048
   },
   "mom63_1:mom63_1-vol": {
-   "n": 511,
-   "hit_rate": 0.326,
+   "n": 512,
+   "hit_rate": 0.325,
    "raw_hits": 165,
-   "raw_rate": 0.323,
-   "avg_fwd": 1.95,
-   "consistency": 0.273
+   "raw_rate": 0.322,
+   "avg_fwd": 1.9,
+   "consistency": 0.276
   },
   "spike:spike": {
-   "n": 1117,
-   "hit_rate": 0.337,
-   "raw_hits": 375,
-   "raw_rate": 0.336,
-   "avg_fwd": 3.84,
+   "n": 1118,
+   "hit_rate": 0.331,
+   "raw_hits": 369,
+   "raw_rate": 0.33,
+   "avg_fwd": 3.67,
    "consistency": 0.417
   },
   "spike:spike+vol": {
-   "n": 608,
-   "hit_rate": 0.328,
-   "raw_hits": 198,
-   "raw_rate": 0.326,
-   "avg_fwd": 1.88,
-   "consistency": 0.388
+   "n": 609,
+   "hit_rate": 0.326,
+   "raw_hits": 197,
+   "raw_rate": 0.323,
+   "avg_fwd": 1.86,
+   "consistency": 0.39
   },
   "spike:spike-vol": {
    "n": 509,
-   "hit_rate": 0.35,
-   "raw_hits": 177,
-   "raw_rate": 0.348,
-   "avg_fwd": 6.18,
-   "consistency": 0.393
+   "hit_rate": 0.34,
+   "raw_hits": 172,
+   "raw_rate": 0.338,
+   "avg_fwd": 5.84,
+   "consistency": 0.395
   },
   "spike:violent": {
-   "n": 89,
-   "hit_rate": 0.34,
-   "raw_hits": 29,
-   "raw_rate": 0.326,
-   "avg_fwd": 1.88,
-   "consistency": 0.422
+   "n": 88,
+   "hit_rate": 0.354,
+   "raw_hits": 30,
+   "raw_rate": 0.341,
+   "avg_fwd": 1.96,
+   "consistency": 0.409
   },
   "trend:monthly": {
-   "n": 39,
-   "hit_rate": 0.34,
+   "n": 43,
+   "hit_rate": 0.314,
    "raw_hits": 12,
-   "raw_rate": 0.308,
-   "avg_fwd": 11.79,
-   "consistency": 0.5
+   "raw_rate": 0.279,
+   "avg_fwd": 11.09,
+   "consistency": 0.455
   },
   "trend:monthly+vol": {
    "n": 7,
@@ -136,41 +136,41 @@
    "consistency": 0.0
   },
   "trend:monthly-vol": {
-   "n": 32,
-   "hit_rate": 0.35,
+   "n": 36,
+   "hit_rate": 0.318,
    "raw_hits": 10,
-   "raw_rate": 0.312,
-   "avg_fwd": 10.91,
-   "consistency": 0.5
+   "raw_rate": 0.278,
+   "avg_fwd": 10.18,
+   "consistency": 0.556
   },
   "trend:weekly": {
-   "n": 168,
-   "hit_rate": 0.324,
-   "raw_hits": 53,
-   "raw_rate": 0.315,
-   "avg_fwd": 13.45,
+   "n": 167,
+   "hit_rate": 0.331,
+   "raw_hits": 54,
+   "raw_rate": 0.323,
+   "avg_fwd": 12.97,
    "consistency": 0.238
   },
   "trend:weekly+vol": {
-   "n": 70,
-   "hit_rate": 0.346,
-   "raw_hits": 23,
-   "raw_rate": 0.329,
-   "avg_fwd": 11.44,
-   "consistency": 0.2
+   "n": 61,
+   "hit_rate": 0.362,
+   "raw_hits": 21,
+   "raw_rate": 0.344,
+   "avg_fwd": 11.07,
+   "consistency": 0.097
   },
   "trend:weekly-vol": {
-   "n": 98,
-   "hit_rate": 0.321,
-   "raw_hits": 30,
-   "raw_rate": 0.306,
-   "avg_fwd": 14.88,
-   "consistency": 0.265
+   "n": 106,
+   "hit_rate": 0.325,
+   "raw_hits": 33,
+   "raw_rate": 0.311,
+   "avg_fwd": 14.06,
+   "consistency": 0.321
   }
  },
  "examples": [
-  "360ONE 2025-04-11 spike up (+7.6%/1d) \u2192 30d +17.8% = HIT",
-  "360ONE 2025-04-22 weekly up (+16.5%/5d) \u2192 90d +0.4% = MISS",
+  "360ONE 2025-04-15 spike up (+7.9%/1d) \u2192 30d +9.2% = HIT",
+  "360ONE 2025-04-23 weekly up (+12.9%/5d) \u2192 90d -2.7% = MISS",
   "360ONE 2025-06-05 spike up (+4.9%/1d) \u2192 30d +12.2% = HIT",
   "360ONE 2025-06-20 mom63_1 up (+2.0%/1d) \u2192 30d -7.5% = MISS",
   "360ONE 2025-07-22 spike down (-6.3%/1d) \u2192 30d -9.7% = HIT",

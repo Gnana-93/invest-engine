@@ -1,11 +1,11 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "buy": [
   {
-   "symbol": "ZENTEC",
-   "score": 75.2,
+   "symbol": "FINCABLES",
+   "score": 75.4,
    "parts": {
-    "quality": 79.5,
+    "quality": 79.9,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -42,15 +42,15 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 1773.1,
-   "date": "2027-01-01",
+   "ref_price": 969.6,
+   "date": "2027-01-02",
    "causes": []
   },
   {
-   "symbol": "JMFINANCIL",
-   "score": 70.4,
+   "symbol": "VTL",
+   "score": 71.8,
    "parts": {
-    "quality": 71.5,
+    "quality": 73.8,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -72,17 +72,77 @@
      "risk_flag": "debt_watch: verify D/E and pledge before acting"
     }
    ],
-   "ref_price": 110.62,
-   "date": "2027-01-01",
+   "ref_price": 495.15,
+   "date": "2027-01-02",
+   "causes": []
+  },
+  {
+   "symbol": "HFCL",
+   "score": 69.9,
+   "parts": {
+    "quality": 70.7,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 164.09,
+   "date": "2027-01-02",
+   "causes": []
+  },
+  {
+   "symbol": "ITC",
+   "score": 67.2,
+   "parts": {
+    "quality": 66.2,
+    "evidence": 50.0,
+    "data_quality": 100.0,
+    "liquidity": 100.0
+   },
+   "band": "B",
+   "strategies": [
+    "turnaround"
+   ],
+   "hits": [
+    {
+     "strategy": "turnaround",
+     "criteria_passed": [
+      "margins improving",
+      "not loss-making"
+     ],
+     "criteria_unknown": [],
+     "bonus": 0,
+     "data_quality": 1.0,
+     "risk_flag": "debt_watch: verify D/E and pledge before acting"
+    }
+   ],
+   "ref_price": 296.3,
+   "date": "2027-01-02",
    "causes": []
   }
  ],
  "watch": [
   {
-   "symbol": "ITCHOTELS",
-   "score": 59.6,
+   "symbol": "PHOENIXLTD",
+   "score": 59.2,
    "parts": {
-    "quality": 53.5,
+    "quality": 52.8,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
@@ -106,10 +166,10 @@
    ]
   },
   {
-   "symbol": "COHANCE",
-   "score": 48.0,
+   "symbol": "ABB",
+   "score": 56.5,
    "parts": {
-    "quality": 34.2,
+    "quality": 48.4,
     "evidence": 50.0,
     "data_quality": 100.0,
     "liquidity": 100.0
